@@ -1,6 +1,6 @@
 # rs-ssm-audit
 
-Code and data for the review *State space models for hyperspectral classification and remote sensing semantic segmentation: a full-text audit of efficiency and evaluation protocols* (Kousthub J V, Saurabh Lingam, Srinivasa Desikan K.E.; IIITDM Kurnool), submitted to *Earth Science Informatics*.
+Code and data for the review *State space models for hyperspectral classification and remote sensing semantic segmentation: a full-text audit of efficiency and evaluation protocols* (Kousthub J V, Saurabh Lingam, Srinivasa Desikan K.E., Anil Kumar R; IIITDM Kurnool), submitted to *Earth Science Informatics*.
 
 The repository contains the PRISMA-guided harvesting and screening pipeline, the full-text audit rules, and the verified audit table with a short evidence snippet for every positive flag.
 

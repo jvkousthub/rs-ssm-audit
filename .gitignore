@@ -1,0 +1,15 @@
+# Copyrighted or redistribution-restricted material
+data/pdfs/
+data/harvest_raw.jsonl
+data/spotcheck_extracts.txt
+data/verify_view.txt
+data/spotcheck_sheet.md
+data/*.log
+# Manuscript (under review) and publisher template
+paper/
+vendor/
+AUDIT_REPORT.md
+scripts/stage5_audit.py
+# Python
+__pycache__/
+*.pyc

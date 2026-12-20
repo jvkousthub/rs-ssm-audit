@@ -1,0 +1,367 @@
+{
+ "10.1109/tgrs.2026.3739973": {
+  "scan:1D-spectral": "canning [22], we propose a novel piece-wise sequential scanning (PSS) along the spectral dimension to fully leverage the reflectance characteristics of different types",
+  "scan:multi-dir/spiral": "n modifying Mamba for natural image processing by considering spatial multi-directional scanning [22], we propose a novel piece-wise sequential scanning (P",
+  "split_disjoint": "steps to determine the train and test set for those datasets without benchmark split. The first step is to apply the SLIC superpixel method to over-segmen",
+  "leakage": "actor of 0.9 for each 20 epochs. Another commonly overlooked issue is information leakage, that is, more testing samples will be seen as the patch size of t",
+  "params": "e classification performance metric (OA) and mean efficiency metrics (number of parameters and MACs) on four benchmark datasets. To better visualize their diffe",
+  "flops": "jing 100094, China. (e-mail: jocelyn.chanussot@inria.fr) Computation (MACs) Parameters Houston2013 Augsburg Longkou Botswana MLP CNN RNN Transfo",
+  "code": "erformance and efficiency perspectives. The code will be available at https://github.com/danfenghong/SpectralMamba for the sake of reproducibility. Index Terms—Artificial"
+ },
+ "arXiv:2501.04944": {
+  "scan:1D-spectral": "EEE TRANSACTIONS ON GEOSCIENCE AND REMOTE SENSING 1 MambaHSI: Spatial-Spectral Mamba for Hyperspectral Image Classification Yapeng Li, Graduate Student Me",
+  "scan:3D-spectral-spatial": "IEEE TRANSACTIONS ON GEOSCIENCE AND REMOTE SENSING 1 MambaHSI: Spatial-Spectral Mamba for Hyperspectral Image Classification Yapeng Li, Graduate Student Me",
+  "split_random": "(AA), and kappa coefficient (κ). To eliminate the deviation caused by randomly selecting training samples, the main com- parative experiments and ablation",
+  "runs": "he figure reports the mean and standard deviation of the results from five runs. stable. From the results in Fig. 12(b), we find that as the number o",
+  "mean_std": "0 94.40±2.93 Shadows 99.91±0.08 99.81±0.11 96.89±0.82 97.21±3.36 96.73±9.02 97.12±2.03 88.78±5.92 98.71±1.10 99.36±0.62 OA(%) 71.31±3.15 70.6",
+  "params": "odel is a channel- layeroriented lightweight network to alleviate the number of parameters and computational complexity associated with CNNs. - For Transformer",
+  "flops": "s We compared the runtime, parameters, and floating point operations (FLOPs) of our method with several SOTA methods on the Pavia University data",
+  "code": "ation backbone for hyperspectral image models. Codes are available at https://github.com/li-yapeng/MambaHSI. Index Terms—Hyperspectral Image Classification, Mamba, State "
+ },
+ "arXiv:2404.18213": {
+  "scan:1D-spectral": "c information from continuous spectral bands through a Bi-directional Spectral Scanning module. Considering the distinct expertise of the two attributes",
+  "scan:2D-bi/cross(SS2D)": "relations by interacting each pixel with its adjacent through a Patch Cross Scanning module and then explores semantic information from continuous spe",
+  "params": "] morpohFormer [14] CasRNN [30] GraphGST [31] 0.0 0.2 0.4 0.6 0.8 1.0 Parameters (M) 75 80 85 90 95 Pavia University S2Mamba SpectralFormer [12] SSFTT [13",
+  "latency": "S2Mamba SpectralFormer[12] Fig. 4. Comparison of model parameters and running times on the Indian Pines (IP), Pavia University (PU), and Houston 2013 (H",
+  "code": "eriority and prospect of S2Mamba. The code will be made available at: https://github.com/PURE-melo/S2Mamba. Index Terms—Hyperspectral image classification, spatial- spect"
+ },
+ "arXiv:2408.14255": {
+  "scan:1D-spectral": "key components: the Multi-Scale Spatial Mamba (MSpa-Mamba) block, the Spectral Mamba (Spe- Mamba) block, and the Fusion Mamba (Fus-Mamba) block. The MSpa-",
+  "scan:2D-bi/cross(SS2D)": "IEEE TRANSACTIONS ON GEOSCIENCE AND REMOTE SENSING 5 then handled by four scanning routes within SSM [59]. The scanning routes are divided into two grou",
+  "scan:3D-spectral-spatial": "SFMamba consists of two parts: 1) The main network with a series of L spatial-spectral Mamba modules to learn high-quality multi-source feature representations. 2",
+  "params": "arameter Analysis We provide a detailed analysis of several important param- eters that may affect the classification performance of our Fig. 5.",
+  "flops": "valuated the model parameters, floating point op- erations per second(FLOPS), and inference time of various methods on the Augsburg dataset, as s",
+  "latency": "model parameters, floating point op- erations per second(FLOPS), and inference time of various methods on the Augsburg dataset, as shown in Table IX. Spe",
+  "code": "pectively. The source codes of MSFMamba will be publicly available at https://github.com/oucailab/MSFMamba. Index Terms—Transformer, state space model, hyperspectral imag"
+ },
+ "arXiv:2405.12487": {
+  "scan:1D-spectral": "s introduced, which performs pixel-wise selective scanning on 3D hyperspectral tokens along the spectral and spatial dimensions. Five scanning routes are",
+  "scan:2D-bi/cross(SS2D)": "recent VMamba [39] introduces a 2D- selective-scanning technique. The cross-scanning mechanism rearranges tokens along spatial dimensions and then tra",
+  "scan:3D-spectral-spatial": "1 3DSS-Mamba: 3D-Spectral-Spatial Mamba for Hyperspectral Image Classification Yan He, Student",
+  "scan:multi-dir/spiral": "m [38] and VMamba [39] extend the Mamba architecture by introducing a multi-directional scanning mech- anism to achieve global contextual modeling, showcas",
+  "runs": "under identical experimental conditions, and the reported results are averaged over five consecutive experiments. 2) Implementation Details: All the experimen",
+  "params": "ics 1D-CNN 2D-CNN 3D-CNN VIT(Pixel) VIT(Patch) SF HSI-BERT 3DSS-Mamba Params (M) 0.0083 0.0101 0.0073 0.1107 0.1107 0.1222 0.3006 0.0103 Flops (G)",
+  "flops": "TER ANALYSIS OF VARIOUS COMPARISON APPROACHES IN TERMS OF PARAMETERS, FLOPS, AND INFERENCE TIME ON THE PU DATASET. Metrics 1D-CNN 2D-CNN 3D-CNN V",
+  "latency": "S OF VARIOUS COMPARISON APPROACHES IN TERMS OF PARAMETERS, FLOPS, AND INFERENCE TIME ON THE PU DATASET. Metrics 1D-CNN 2D-CNN 3D-CNN VIT(Pixel) VIT(Patch)"
+ },
+ "arXiv:2404.18401": {
+  "scan:1D-spectral": "he token generation module converts any given HSI cube to spatial and spectral tokens as sequences. And then these tokens are sent to stacked spectral-spa",
+  "scan:3D-spectral-spatial": "ps://doi.org/10.3390/xxxxx www.mdpi.com/journal/remotesensing Article Spectral-Spatial Mamba for Hyperspectral Image Classification Lingbo Huang 1, Yushi Chen 1*",
+  "split_random": "ith varying random initializations. Besides, the training samples are randomly selected from all labeled samples each time. However, the training samples r",
+  "runs": "ss of the classification methods’ output results, the experiments are repeated ten times with varying random initializations. Besides, the training samples ar",
+  "mean_std": "Stone-Steel-Towers 95.48±4.71 99.18±0.91 79.51±4.48 68.09±12.75 99.32±0.68 98.49±1.67 100.0±0.00 99.59±0.63 99.73±0.82 OA (%) 73.32±2.25 89.",
+  "params": "for different models CT-Mixer SS-LSTM SS-GRU SS-Transformer SS-Mamba Param. 0.77M 1.00M 0.81M 0.48M 0.47M Test Time 8.61ms 7.77ms 9.14ms 11.05ms",
+  "latency": "M SS-GRU SS-Transformer SS-Mamba Param. 0.77M 1.00M 0.81M 0.48M 0.47M Test Time 8.61ms 7.77ms 9.14ms 11.05ms 10.45ms OA (%) 94.33 95.51 95.95 94.99 9",
+  "code": "ethod opens a new window for HSI classification. Code is available at https://github.com/mengduanjinghua/Spectral-spatial-Mamba-for-HSIC. Keywords: Deep learning, hypersp"
+ },
+ "arXiv:2405.12003": {
+  "scan:2D-bi/cross(SS2D)": "Graphical Abstract Mamba-in-Mamba: Centralized Mamba-Cross-Scan in Tokenized Mamba Model for Hyperspectral Image Classification Weili",
+  "scan:3D-spectral-spatial": "SI classification. Moreover, Sheng et al. [63] proposed a lightweight spectral-spatial Mamba-convolution model for HSI classification, utilizing spatial unidirect",
+  "scan:multi-dir/spiral": "n by ensuring continuity in scanning across pixels. It also preserves multi-directional information inherent in the image’s direction-sensitive properties.",
+  "split_disjoint": "s, Pavia University, Houston 2013, and WHU-Hi- HongHu, with fixed and disjoint training-testing samples, demonstrating the feasibility and efficiency. Mamba-",
+  "split_random": "mples. We established two scenarios: 1) using a general sample of 10% randomly selected 34 Figure 18: The comparison on the training time, OA(%) and model",
+  "params": "hardware-constrained environments; 2) Transformers often have a large number of parameters, increasing the risk of overfitting, especially with the limited trai"
+ },
+ "arXiv:2410.05100": {
+  "scan:1D-spectral": "1 IGroupSS-Mamba: Interval Group Spatial-Spectral Mamba for Hyperspectral Image Classification Yan He, Student Member, IEEE,",
+  "scan:2D-bi/cross(SS2D)": "erators, the scanning direction of each group is selected from one of four directions: left-to-right, right-to-left, top-to-bottom, and bottom-to-top, alo",
+  "scan:3D-spectral-spatial": "1 IGroupSS-Mamba: Interval Group Spatial-Spectral Mamba for Hyperspectral Image Classification Yan He, Student Member, IEEE,",
+  "scan:multi-dir/spiral": "a framework (IGroupSS-Mamba) for HSI classification, which allows for multi-directional and multi-scale global spatial-spectral information extraction in a",
+  "runs": "ed under identical experimental conditions, with the reported results averaged over five consecutive trials. 2) Implementation Details: All experiments are co",
+  "params": "A)(∆B) = ∆B, (2) where A and B represent the discretized forms of the param- eters A and B, respectively. After the discretization step, the disc",
+  "flops": "cy and achieves lower model parameters and floating point operations (FLOPs). Index Terms—HSI classification, Mamba, spatial-spectral. I. INTRODU",
+  "latency": "on all datasets is detailed, focusing on model parameters, Flops, and inference time. Parameters represent the number of parameters in the entire network."
+ },
+ "arXiv:2408.01372": {
+  "scan:1D-spectral": "opose the morphological spatial mamba (SMM) and morphological spatial-spectral Mamba (SSMM) model (MorpMamba), which combines the strengths of morphologic",
+  "scan:2D-bi/cross(SS2D)": "es spatial and spectral features using SSMs. This model employs Patch cross-scanning and Bi-directional spec- tral scanning to capture spatial and spe",
+  "scan:3D-spectral-spatial": "s, we propose the morphological spatial mamba (SMM) and morphological spatial-spectral Mamba (SSMM) model (MorpMamba), which combines the strengths of morphologic",
+  "scan:multi-dir/spiral": "cy. However, the authors noted lim- itations, including redundancy in multi-directional scan- ning strategies and challenges in fully leveraging spectral i",
+  "params": "d κ coefficient. The datasets include the UH, LK, PU, PC, and SA. The number of parameters for each model is also provided. Moreover, this table presents the re",
+  "code": "aintaining high accuracy. The code will be made publicly available at https://github.com/mahmad000/MorpMamba. Keywords: Hyperspectral Imaging; Morphological Operations; S"
+ },
+ "arXiv:2406.07050": {
+  "scan:1D-spectral": "ch spectral information in HSIs. Moreover, directly scanning features along the spectral dimension to extract global spectral features from Mamba introduces a heavy com",
+  "scan:2D-bi/cross(SS2D)": "ely, the lightweight spectral Mamba block is designed with a spectral bidirectional scan to learn global spectral cor- relations from both forward and reverse",
+  "scan:3D-spectral-spatial": "1 DualMamba: A Lightweight Spectral-Spatial Mamba-Convolution Network for Hyperspectral Image Classification Jiamu Shen",
+  "scan:multi-dir/spiral": "ncing its global modeling capabilities for spatial contexts through a multi-directional scanning strategy. Naturally, we seek to employ Mamba in HSI classi",
+  "params": "arge increase in model complexity and an exponential rise in both the number of parameters and FLOPs. Furthermore, since HSIs are captured by high-altitude sens",
+  "flops": "superior reduction in model parameters and floating point operations (FLOPs). Index Terms—Hyperspectral image classification, lightweight model,"
+ },
+ "arXiv:2407.08255": {
+  "scan:1D-spectral": "ming Cai, Member, IEEE, and Yujie He Abstract—Efficient extraction of spectral sequences and geospatial information has always been a hot topic in hy- perspe",
+  "mean_std": "±0.16 16 83.17±8.52 100.00±0.00 99.47±0.75 98.41±2.24 98.41±1.30 94.53±2.37 99.47±0.75 98.94±1.50 100.00±0.00 100.00±0.00 OA(%) 66.96±2.25 65",
+  "params": "AutoRes, respectively. where WR, WC ∈R1×D represents learnable weight param- eters, Conv(·) denotes 2-D convolution, Conv(Rs·CT s ) forms a globa",
+  "flops": "EFFICIENCY FOR DIFFERENT METHODS Methods Running Time (s) Complexity (FLOPs) IP SA UH2013 Train Test Train Test Train Test 3D CNN 76.27 3.16 81.6",
+  "latency": "E VIII COMPARISON OF RUNNING EFFICIENCY FOR DIFFERENT METHODS Methods Running Time (s) Complexity (FLOPs) IP SA UH2013 Train Test Train Test Train Test",
+  "code": "Mamba achieved optimal performance. The core code will be released at https://github.com/ahappyyang/GraphMamba. Index Terms—Hyperspectral image classification; Mamba; Gra"
+ },
+ "10.1109/jstars.2025.3539791": {
+  "scan:1D-spectral": "reover, He et al. [28] developed a lightweight interval group spatial-spectral mamba framework, leveraging an IGSM to enhance multidi- rectional spatial-s",
+  "scan:2D-bi/cross(SS2D)": "ck (SSIB), a frequency group embedding module (FGEM), and an adaptive bidirectional Mamba block (ABMB). Building on the observation that the high-frequency com",
+  "scan:3D-spectral-spatial": "tion. Moreover, He et al. [28] developed a lightweight interval group spatial-spectral mamba framework, leveraging an IGSM to enhance multidi- rectional spatial-s",
+  "params": "cy domain. Group-based convolutions enhance the model by reducing the parameter count and computational complex- ity, speciﬁcally designed to extract share",
+  "code": "00083, China (e-mail: leejy@ustb.edu.cn). Code is available online at https://github.com/zhangxc0105/FAHM. Digital Object Identiﬁer 10.1109/JSTARS.2025.3539791 Index Term"
+ },
+ "arXiv:2408.01231": {
+  "scan:1D-spectral": "ovel approach that integrates wavelet transformation with the spatial-spectral Mamba architecture to enhance HSI classification. WaveMamba captures both l",
+  "scan:3D-spectral-spatial": "mba, a novel approach that integrates wavelet transformation with the spatial-spectral Mamba architecture to enhance HSI classification. WaveMamba captures both l"
+ },
+ "arXiv:2504.20509": {
+  "scan:1D-spectral": "ure essential spatial context. In contrast, the SSE is designed using spectral Mamba structures with both forward and backward scanning directions, enabli",
+  "scan:3D-spectral-spatial": "ext of remote sensing scenes. In addition, although multi-directional spectral-spatial scan- ning [23] is commonly employed to enhance feature diver- sity, exist",
+  "scan:multi-dir/spiral": "istic spatial context of remote sensing scenes. In addition, although multi-directional spectral-spatial scan- ning [23] is commonly employed to enhance fe",
+  "split_random": "mputation. For the first two datasets, only 15 samples per class were randomly chosen for the training set, while 30 samples per class were selected for t",
+  "runs": "age accuracy (AA), and the kappa coefficient (𝜅). Each experiment was repeated 10 times with different random seeds, and the results are reported as the mean",
+  "mean_std": "13±1.28 9 95.34±2.48 91.28±6.14 98.26±0.91 99.12±0.83 99.67±0.39 99.54±0.22 97.50±1.01 98.70±1.67 93.31±0.45 98.53±1.44 OA (%) 90.46±2.66 84.",
+  "params": "ficiency among different methods on the Pavia University dataset. The number of model parameters and FLOPs are measured with an input size of 103 × 13 × 13. The best",
+  "flops": "n four critical metrics: model parameters, floating-point operations (FLOPs), training time, and inference time. The comparison results are summa",
+  "latency": "del parameters, floating-point operations (FLOPs), training time, and inference time. The comparison results are summarized in Table 7. It can be seen tha",
+  "code": "particularly Mamba- based ones. The code will be available online at https://github.com/YichuXu/MambaMoE. 1. Introduction Hyperspectral images (HSIs) contain hundreds of "
+ },
+ "arXiv:2503.06446": {
+  "scan:2D-bi/cross(SS2D)": "rchitecture with linear complexity and a cross-attention module Cross-SS2D are designed, which fully considers effec- tive and efficient informa",
+  "split_disjoint": "of 2.5 meters, and the entire dataset consists of 349 × 1905 pixels. Predefined training and testing sets are available for classification tasks, with details in Table II",
+  "params": "r. We introduce modality-specific adapters to train only a very small number of parameters. It can be observed that direct inference can bring a small improveme",
+  "code": "ouble improvement in accuracy and efficiency. The code is released at https://github.com/kaka-Cao/M3amba. Index Terms—Deep learning, Remote Sensing, Multi-modal, Feature "
+ },
+ "arXiv:2408.01224": {
+  "scan:1D-spectral": "LETTER Multi-head Spatial-Spectral Mamba for Hyperspectral Image Classification Muhammad Ahmada, Muhammad Hass",
+  "scan:2D-bi/cross(SS2D)": "th the data’s high dimensionality and complexity [33]. Mamba’s unique cross-scan strategy bridges 1D and 2D sequence scanning, effectively modeling sp",
+  "scan:3D-spectral-spatial": "LETTER Multi-head Spatial-Spectral Mamba for Hyperspectral Image Classification Muhammad Ahmada, Muhammad Hass",
+  "split_random": "ameters to minimize loss. Training, validation, and test samples were randomly selected, with various random split percentages tested. The initial patch si",
+  "code": "pdf hyperlink: https://github.com/MHassaanButt/MHA_SS_Mamba"
+ },
+ "10.1109/jstars.2025.3598755": {
+  "scan:1D-spectral": "he remote sensing ﬁeld as well. For example, Yao et al. [58] proposedaspectral Mamba, whichusedthepiecewisesequential scanning strategy for HSI classiﬁcat",
+  "scan:2D-bi/cross(SS2D)": "alent of the Mamba block. The introduction of the 2-D selective scan (SS2D) mod- ule enables each pixel to amalgamate information from all other",
+  "mean_std": "imension. Fig. 9. Relationship between classiﬁcation accuracy (values ± standard) and the depth of the FSSM block. The classiﬁcation results",
+  "params": "n VMamba, which replaces the standard scanning scheme and reduces the number of parameters in VMamba. Extensive exper- iments on three public multimodal remote",
+  "flops": "he proposed light- weighted fusion VMamba achieves a 20% reduction in FLOPs compared with the standard VMamba on the Houston dataset for multimod"
+ },
+ "10.3390/rs17152577": {
+  "scan:1D-spectral": "utational complexity limitation when processing high-dimensional hyperspectral sequences, failing to effectively address the inherent scalability challenges",
+  "mean_std": "adjustments: Indian Pines is most sensitive to learning rate changes (±2% performance fluctuation), while Pavia University is most robust (fl",
+  "params": "tectural paradigms. CNN methods range from lightweight CNN_inception (3.72 M parameters) to parameter-heavy CNN_resnet (21.79 M parameters). Attention method",
+  "latency": "or- mance, with 0.619 s as its average epoch time and 0.238 ms as its inference time, enabling real-time processing. The inference speed matches the Trans",
+  "vram": "Indian Pines dataset. Method Total Parameters Model Size (MB) Epochs Peak GPU Memory (MB) Total Training Time (s) Avg. Epoch Time (s) Avg. Inference Time"
+ },
+ "10.1109/tetc.2025.3626943": {
+  "scan:1D-spectral": "ruction errors, requiring careful tuning [42]. The Vision and Spatial-Spectral Mamba models aim to reduce the computational complexity of transformers whi",
+  "scan:2D-bi/cross(SS2D)": "(MiM) framework [50] innovates HSI classification by leveraging Mamba-Cross-Scan (MCS) transformations and tokenized feature learning. Its integration",
+  "scan:3D-spectral-spatial": "ph construction errors, requiring careful tuning [42]. The Vision and Spatial-Spectral Mamba models aim to reduce the computational complexity of transformers whi",
+  "params": "tes. The memory for parameters is calculated by multiplying the total number of parameters by 4 bytes (assuming float32 precision). Activation memory is estimat",
+  "latency": "× 217 × 224) exhibits a moderate training time of 587 seconds and an inference time of 13 seconds, indicating that the model requires a moderate amount o",
+  "vram": "ference Time (s) Inference Time UH SA PC PU HC 0.88 0.89 0.89 0.9 0.9 Memory (MB) Memory Fig. 5: Comparison of training time, inference time, and memor"
+ },
+ "10.3390/rs16214050": {
+  "scan:2D-bi/cross(SS2D)": "lobal–Local Mamba encoder, which effectively models context through a 2D selective scanning mechanism while introducing local bias to enhance the spatia",
+  "scan:3D-spectral-spatial": "2024, 16, 4050 4 of 20 branch CNN architecture to accurately extract 3D spectral–spatial information from HSI data while simultaneously capturing 2D e",
+  "scan:multi-dir/spiral": "c kernels by maximizing the divisibility of the reproduced kernels in Hilbert space. It can greatly improve HSI classification performance without",
+  "mean_std": "6.71 ± 4.74 92.59 ± 4.18 61.84 ± 7.68 64.62 ± 6.62 88.08 ± 6.92 72.39 ± 11.3 76.20 ± 2.84 69.37 ± 5.69 61.31 ± 2.3 93.57 ± 1.77 OA(%) 88.92 ±"
+ },
+ "10.1109/jstars.2025.3585640": {
+  "scan:2D-bi/cross(SS2D)": "haping operation is ﬁrst applied to transpose the input data. A novel bidirectional scanning approach is then proposed to enhance the characterization of spec",
+  "split_random": "ch class is provided in detail in Table I. B. Experimental Setting We randomly selected 1% of the total samples for the training and validation sets, while",
+  "params": "drobustnessandgeneralization capabilities. D. Complexity Analysis The number of parameters, training time, and ﬂoating-point operations (FLOPs) for different me",
+  "flops": "he number of parameters, training time, and ﬂoating-point operations (FLOPs) for different methods on three datasets are shown in Table VI. These",
+  "latency": "pared to HCT and CMFAEN, our method has fewer parameters. In terms of inference time, our method demonstrates superior performance compared to both CMFAEN",
+  "profiler": "calculated with a batch size of 1, using the methods provided by the Thop library. It can be observed that dataset size inﬂuences both the numb"
+ },
+ "10.3390/rs17132208": {
+  "scan:1D-spectral": "for local spatial feature extraction while utilizing Transformers for spectral sequence modeling. Graham et al. [23] incorporated convolutional operations be",
+  "scan:3D-spectral-spatial": "mation, respectively. He et al. [44] proposed a 3D state space model (3D-SSM) to simul- taneously model spatial and spectral information, enhanci",
+  "split_random": "USA). For training, 100 non-overlapping (15 × 15) pixel patches were randomly extracted from each dataset to construct the input feature space, ensuring re",
+  "mean_std": "± 20.06 11.55 ± 18.72 8.81 ± 17.82 39.23 ± 32.33 31.90 ± 16.30 38.93 ± 25.76 85.71 ± 2.71 44.40 ± 20.75 86.90 ± 6.16 OA (%) 94.28 ± 1.41 88.",
+  "params": "ond, 3D-CNNs suffer from excessive computational complexity, as their parameter counts grow cubically with input dimensions, making them impractical for la",
+  "flops": "s on the Indian Pines dataset by measuring floating-point operations (FLOPs), number of parameters (Param), training time, and testing time, as s",
+  "latency": "operations (FLOPs), number of parameters (Param), training time, and testing time, as summarized in Table 10. Notably, our proposed MRFP-Mamba method a",
+  "code": "ment: The codes and parameters of our model are publicly available at https://github.com/Li-gzhu/MRFP-Mamba (accessed on 20 April 2025). Conflicts of Interest: The author"
+ },
+ "10.3390/rs17142489": {
+  "scan:1D-spectral": "sually extract spectral features from the perspective of changing the spectral scanning direction, without considering the dependency of neighboring spec",
+  "scan:2D-bi/cross(SS2D)": "obal context requirements of visual understanding. The network uses a bidirectional Mamba structure to replace the self-attention mechanism. Liu et al. [54] pr",
+  "scan:3D-spectral-spatial": "s not suitable for high-dimensional scenes, an algorithm based on the 3D-Spectral-Spatial Selective Scanning (3DSS) mechanism was proposed, and five sc",
+  "scan:multi-dir/spiral": "t al. [25] proposed an LE-Mamba model for HSI classification, using a multi-directional local spatial scanning mechanism in the spatial dimension to improv",
+  "split_random": "×C, where P is the size of the patch. Finally, the processed data are randomly divided into training and test sets and input into the model. Spatial autoc",
+  "params": "n be observed that as the number of reduced bands increases, both the number of parameters and FLOPs of the model increase. However, when the number of reduced",
+  "flops": "datasets to explore their joint effects on OA, model parameters, and FLOPs. The experimental results are shown in Tables 9–12. From the tables,",
+  "latency": "alysis We compared parameters, floating point operations (FLOPs), and running time with several SOTA methods on the Indian Pines dataset. The comparison"
+ },
+ "10.3390/rs16244653": {
+  "scan:1D-spectral": "el performance. The SSUM model is composed of two branches, i.e., the Spectral Mamba branch and the Spatial Mamba branch, designed to extract the features",
+  "scan:2D-bi/cross(SS2D)": "Mamba branch, a Spatial Mamba (SM) module is designed by combining a 2D Selective Scan Module (SS2D) and Spatial Attention (SA) into a unified network",
+  "split_random": ": Indian Pines, Pavia University, Salinas Valley, and WHU-Hi-LongKou. Randomly selected training sets are consistently used across experiments to ensure fa",
+  "params": "the PCA dimensionality reduction method. In addition, we analyze the parameter quantity of the models involved in the comparative experimentation using the I"
+ },
+ "arXiv:2504.09446": {
+  "scan:1D-spectral": "arse Deformable Spatial Mamba Module (SDSpaM) and a Sparse Deformable Spectral Mamba Module (SDSpeM) are designed for tailored modeling of the spatial inf",
+  "flops": "s the influence of sparsity ratios and the floating-point operations (FLOPs). As we can see, our sparse approach not only has much less FLOPS wit"
+ },
+ "arXiv:2404.02457": {
+  "scan:2D-bi/cross(SS2D)": "ncies [11]. The detailed struc- ture is presented in Fig. 2(a), where 2D-selective-scan (SS2D) is the core computing unit of the VSS block. The SS2D met",
+  "split_disjoint": "iculture [16]. The 1833 images are partitioned into two subsets, with 1156 images allocated for training and 677 images for testing. The two datasets contrast in terms of",
+  "params": "HE ISPRS VAIHINGEN DATASET. BOLD VALUES ARE THE BEST. Model FLOPs (G) Parameter (M) Memory (MB) MIoU(%) ABCNet 7.81 13.67 1008 75.20 TransUNet 64.55 105.",
+  "flops": "a is eval- uated using three metrics: floating-point operation count (FLOPs), model parameters, and memory footprint. FLOPs accesses into the mod",
+  "vram": "NGEN DATASET. BOLD VALUES ARE THE BEST. Model FLOPs (G) Parameter (M) Memory (MB) MIoU(%) ABCNet 7.81 13.67 1008 75.20 TransUNet 64.55 105.32 3122 78.1",
+  "code": "ages semantic segmentation. The source code will be made available at https://github.com/sstary/SSRS. Index Terms—Visual State space model, Remote Sensing, Semantic Segme"
+ },
+ "arXiv:2405.10530": {
+  "scan:2D-bi/cross(SS2D)": "ion, CS means the channel and spatial attention module, 2D-SSM is the 2D selective scan module, and ⊙denotes the Hadamard product. The original Mamba mo",
+  "split_disjoint": "Vaihingen, and LoveDA [19] RS segmenta- tion datasets. For the ISPRS Potsdam dataset, 14 images are allocated for testing, while the remaining 23 images (excluding image ",
+  "params": "a harmonious balance across these metrics, exhibiting lower FLOPs and parameter counts alongside a relatively modest memory footprint. Despite this, JOURNA",
+  "flops": "l complexities using three metrics: floating-point opera- tion count (FLOPs), model parameters, and memory footprint. Remarkably, CM-UNet achieve",
+  "vram": "LUATED ON THE ISPRS VAIHINGEN DATASET. Model FLOPs (G) ↓ Param. (M) ↓ Memory (MB) ↓ mIoU(%) ↑ ABCNet [22] 7.81 13.39 306.18 81.30 CMTFNet [16] 17.14 30",
+  "code": "ng methods in various performance metrics. The codes are available at https://github.com/XiaoBuL/CM-UNet. Index Terms—UNet, Visual State Space Model, Remote Sensing Seman"
+ },
+ "arXiv:2404.01705": {
+  "scan:1D-raster/vanilla-SSM": "a similar architecture by replacing multi- head self-attention with a Mamba block. This Mamba block is utilized for feature extraction from high-resolu",
+  "split_disjoint": "semantic classes. Its image resolution is 1024 × 1024. It consists of 2522 training images, 1669 validation images, and 1796 test images, with the validation set used for",
+  "params": "SAMBA AND OTHER COMPARED METHODS. Decoder Encoder Flops per patch (G) Parameters (M) UperNet ConvNeXt 234 59.2 UperNet ResNet50 237 64.0 DeepLab V3+ ResNe",
+  "flops": "PARAMETERS BETWEEN SAMBA AND OTHER COMPARED METHODS. Decoder Encoder Flops per patch (G) Parameters (M) UperNet ConvNeXt 234 59.2 UperNet ResNet",
+  "code": "cation. The source code and baseline implementations are available at https://github.com/zhuqinfeng1999/Samba. Index Terms—Mamba, Semantic Segmentation, Images, State Spa"
+ },
+ "arXiv:2408.11545": {
+  "scan:2D-bi/cross(SS2D)": "VSS Block × 2 Patch Expanding VSS Block × 2 Layer Norm Linear DW Conv SS2D Layer Norm Linear Linear (b) VSS Block of MSD (c) LSM Block of LSM St",
+  "split_disjoint": "o multi-scale land-covers and complex con- tents. In our experiments, following the official settings [20], 2522 images were utilized for training, 1669 images for vali-",
+  "params": "emantic segmentation, its quadratic computational complexity and high parameter count [7] have inevitably limited the application efficiency in high-resolu",
+  "flops": "4090. THE BEST VALUES ARE IN BOLD. Method Backbone Param(M) Memo(MB) FLOPs(G) mF1(%) mIoU(%) OA(%) BANet [3] ResT-Lite 12.73 194.61 85.43 90.32",
+  "vram": "VIDIA RTX 4090. THE BEST VALUES ARE IN BOLD. Method Backbone Param(M) Memo(MB) FLOPs(G) mF1(%) mIoU(%) OA(%) BANet [3] ResT-Lite 12.73 194.61 85.43",
+  "code": "print and reduced computational cost. The source code is available at https://github.com/EnzeZhu2001/UNetMamba. Index Terms—Remote sensing, semantic segmentation, mamba I"
+ },
+ "arXiv:2405.08493": {
+  "scan:2D-bi/cross(SS2D)": "flattening, followed by merging, consistent with Vim; (c) Scanning in four directions sequentially, followed by merging, consistent with VMamba; (d) Serpe",
+  "scan:multi-dir/spiral": "traction through the S6 Block, and subsequently the features from all eight directions are merged. When the number of considered scanning directions is 1,",
+  "params": "DE ON SEGMENTATION ACCURACY IN TERMS OF MIOU. Patch size Stride Flops #Param. Vaihingen Potsdam LoveDA 4×4 4 252.00G 79.20M 74.73 82.88 46.25 8×8",
+  "flops": "ce’s length and computational load. We use floating point operations (Flops) to quantify the computational load, which is calculated using one ra"
+ },
+ "arXiv:2410.05624": {
+  "scan:2D-bi/cross(SS2D)": "ion network based on vision Mamba (CVMH- UNet). This method designs a cross-scanning visual state space block (CVSSBlock) that uses cross 2D scanning",
+  "params": "ering its floating- point operations per second (FLOPs) and the total number of parameters. Higher values of OA, mIoU, and mF1 indicate better model performance",
+  "flops": "complexity by considering its floating- point operations per second (FLOPs) and the total number of parameters. Higher values of OA, mIoU, and m"
+ },
+ "10.3390/rs16142620": {
+  "scan:2D-bi/cross(SS2D)": "ion, essential for output quality. Vim [26] and VMamba [27] introduce bidirectional SSM blocks and the Cross-Scan Module (CSM) for efficient visual represen-",
+  "split_disjoint": "s to 1024 × 1024. For the Vaihingen dataset, similar to [36], we used 16 images for training and 17 images for testing, which is also the widely used partitioning method ",
+  "params": "ike embedded GPUs in UAVs, necessitating segmentation models with low parameter counts, minimal power consumption, and high computational efficiency. Deep",
+  "latency": "of 91.08%, 91.30%, and 83.92%, respectively, with a frame rate of 135 FPS for a 512 × 512 input. Although AFE’s frame rate was slightly lower t",
+  "code": "s utilized are available for access at the RTMamba GitHub repository: https://github.com/AZong76/rt-mamba, accessed on 10 May 2024. Conflicts of Interest: The authors dec"
+ },
+ "arXiv:2409.06309": {
+  "scan:2D-bi/cross(SS2D)": "plexity while preserv- ing global receptive fields by incorporating a Cross-Scan Mod- ule (CSM) that traverses the spatial domain and transforms non-c",
+  "scan:multi-dir/spiral": "ce Model (PP-SSM) block, combines a local auxiliary mechanism with an omnidirectional state space model (OSS) that selectively scans feature maps from ei",
+  "split_disjoint": "ch with a resolution of 1024 × 1024 pixels. The dataset is split into 1156 training images and 677 testing images. The training set consists of images indexed from No. 13",
+  "params": "ing the computational load during inference. Parameters represent the number of model parameters that need to be learned, serving as an important measure of model com",
+  "flops": "ional complexity analysis for all the models discussed in this paper. FLOPs, parame- ters, and memory usage are used to comprehensively assess th",
+  "vram": "for all the models discussed in this paper. FLOPs, parame- ters, and memory usage are used to comprehensively assess the complexity of PPMamba compared"
+ },
+ "10.3390/s24227266": {
+  "scan:2D-bi/cross(SS2D)": "n (DWConv) utilized in the original Mamba, and the selective scan 2D (SS2D) unit used to model long-range spatial information from the feature.",
+  "params": "onal Complexity We employed floating-point operations (FLOPs) and the number of model parameters as our evaluation criteria to evaluate the computational complexity o",
+  "flops": "is of Computational Complexity We employed floating-point operations (FLOPs) and the number of model parameters as our evaluation criteria to eva",
+  "code": "pdf hyperlink: https://github.com/YanWang-WHPU/MFMamba"
+ },
+ "arXiv:2509.20918": {
+  "scan:2D-bi/cross(SS2D)": "echanisms pioneered by Swin Transformer [22], we adapt Vision Mamba’s four-directional scanning paradigm to operate within local regions. This adaptation",
+  "scan:multi-dir/spiral": "g patterns [15], such as Z-shaped [16], S-shaped [17], diagonal [18], spiral [19], tree-based [20], or random sequences [21], to transform 2D feat",
+  "split_disjoint": "istent with those used in other studies. The LoveDA dataset comprises 2,522 training images, 1,669 validation images, and 1,796 test images. Each image is constituted of "
+ },
+ "arXiv:2506.18006": {
+  "scan:2D-bi/cross(SS2D)": "cting meaningful features at both local and global scales, leveraging bidirectional scanning and large convolutional kernels for enhanced performance. In this",
+  "params": "rms transformer- based counterparts of similar scale in terms of both parameter count and computational cost, achieving higher accuracy while maintaining s",
+  "flops": "II COMPARISON OF MODEL COMPLEXITY AND FALSE POSITIVES. Model size and FLOPs Model Params (M) FLOPs (G) Mix Transformer [14] 286 ≈389 OSDMamba 110",
+  "code": "lable datasets. The source codes will be made publicly avail- able at https://github.com/Chenshuaiyu1120/Oil-Spill-detection. Index Terms—Oil spill detection, remote sens"
+ },
+ "10.1109/jstars.2025.3650425": {
+  "scan:2D-bi/cross(SS2D)": "sed [35], [36], [37], [38]. For instance, UNetMamba [39] utilizes the SS2D multi- directional scanning technique introduced by VMamba, which exa",
+  "scan:multi-dir/spiral": "s effective feature representation. Meanwhile, RS-Mamba [36] utilizes eight-directional linear scanning to capture multidirec- tional spatial features in R",
+  "split_disjoint": "building, low vegetation, tree, car, and clutter/background. We used 24 images for training and the remaining 14 images for testing. 3) Vaihingen: The Vaihingen dataset s",
+  "params": "on the LoveDA dataset, and 72.24% on the GID dataset while using only 10.61M parameters and 26.28G ﬂoating-point operations. These results validate the effec",
+  "flops": "nce. With only 10.61M parameters and 26.28G ﬂoating-point operations (FLOPs), BRSMamba achieved the highest mean intersection over union (mIoU),",
+  "vram": "T TABLE VII COMPARISON OF MODEL SIZE IN TERMS OF PARAMETERS, TRAINING MEMORY USAGE, AND FLOPS of BRSMamba’s boundary injection mechanism (BBR module) in"
+ },
+ "10.3390/s25196225": {
+  "scan:2D-bi/cross(SS2D)": "he Visual State Space (VSS) module, whose core Selective Scanning 2D (SS2D) mechanism enables efficient modelling of long-range de- pendencies w",
+  "scan:multi-dir/spiral": "Additionally, RS- Mamba [35] introduces a VSS module equipped with an Omnidirectional Selective Scan Module (OSSM), which enhances multi-directional glob",
+  "split_disjoint": "together with the corresponding DSM data. The dataset is divided into 18 images for training and 16 images for validation or testing. The training set comprises the follo",
+  "params": "omplexity Analysis We adopt floating point operations (FLOPs) and the number of model parameters as evaluation metrics to assess the computational complexity of the p",
+  "flops": "Computational Complexity Analysis We adopt floating point operations (FLOPs) and the number of model parameters as evaluation metrics to assess t"
+ },
+ "10.3390/rs17152696": {
+  "scan:2D-bi/cross(SS2D)": "ving fusion precision and semantic consistency. In the third stage, a bidirectional scanning strategy is introduced to achieve a comprehensive integra- tion o",
+  "scan:multi-dir/spiral": "dary-enhanced multilevel multimodal fusion architecture that combines multi-directional large strip con- volutions for fine-grained boundary extraction wit",
+  "split_disjoint": "ropping the blocks into smaller images. This results in approximately 960 training images and 320 testing images. Figure 6. Data samples of size 1024 × 1024 from (a,b) Va",
+  "params": "ent kernel size configurations of the LSSD module and their impact on Params, FLOPs, and mIoU on the Vaihingen dataset. Bold numbers indicate the",
+  "flops": "el size configurations of the LSSD module and their impact on Params, FLOPs, and mIoU on the Vaihingen dataset. Bold numbers indicate the best re"
+ },
+ "10.1109/jstars.2026.3650916": {
+  "scan:2D-bi/cross(SS2D)": "direc- tional state-space modeling. Speciﬁcally, for each position i, four directional states, horizontal (α), vertical (β), forward diagonal (−→ α ), and",
+  "split_disjoint": "pixels and a ground sampling distance of 9 cm. The dataset comprises 33 images, with 17 for training and 16 for testing. All images are preprocessed into 512 × 512 patche",
+  "params": "ION OF REMOTE SENSING IMAGES 3957 Fig. 16. Visualization of FLOPs and Params for different methods. semantic representation learning. In the middl",
+  "flops": "SEGMENTATION OF REMOTE SENSING IMAGES 3957 Fig. 16. Visualization of FLOPs and Params for different methods. semantic representation learning. I",
+  "code": "0098, China (e-mail: hhuxunan@gmail.com). Data is available online at https://github.com/darkseid-arch/ReSMamba. Digital Object Identiﬁer 10.1109/JSTARS.2026.3650916 I. I"
+ },
+ "10.3390/rs17173120": {
+  "scan:2D-bi/cross(SS2D)": "ansformation via the SiLU activation function, and processing through SS2D and layer normalization. After these operations, the resulting featur",
+  "scan:multi-dir/spiral": "odel to capture contextual information from multiple directions. This multi-directional scanning mechanism ensures a comprehensive understanding of cloud a",
+  "params": "e ability to extract global semantic features, they also increase the number of parameters, so their high computational complexity still needs to be optimized."
+ },
+ "arXiv:2604.06844": {
+  "scan:2D-bi/cross(SS2D)": "mation filtering. (a) DS-Mamba Block (b) Mamba Block SiLU DWConv SiLU SS2D LN Linear Linear Linear 𝐹𝐹cnn small-scale branch large-scale branch 𝐹",
+  "split_disjoint": "ed annotators to outline cloud and cloud-shadow boundaries. Among the 108 scenes, 86 are used for training and the remaining 22 for testing. The Levir CS dataset [39] con",
+  "split_random": "1200 pixels, with a spatial resolution of 160 meters. The dataset is randomly divided into two subsets: 3,068 scenes for training and 1,100 scenes for te",
+  "code": "ng high efficiency and process transparency. Our code is available at https://github.com/jayoungo/CloudMamba. Index Terms—Remote sensing, cloud detection, state space mod"
+ },
+ "10.3390/s26020640": {
+  "scan:2D-bi/cross(SS2D)": "local enhancement, and global scanning. (a) Schematic diagram of the 2D Selective Scan (SS2D) operation. (b) Architecture of the Visual State Space (VS",
+  "scan:multi-dir/spiral": "es correlation with other patches, and the yellow arrows indicate the multi-directional scanning paths along which the query patch interacts with distant p",
+  "split_disjoint": "d cover types. For this study, a 7:2:1 split was employed, allocating 1479 images for training, 423 for validation, and 211 for testing. To reduce overfitting and improve",
+  "params": "computational complexity of our proposed method, en- compassing both parameter count (Params) and floating-point operations (FLOPs), as shown in Table 7.",
+  "flops": "mpassing both parameter count (Params) and floating-point operations (FLOPs), as shown in Table 7. Relative to competing approaches, our design d"
+ },
+ "10.3390/rs17193367": {
+  "scan:2D-bi/cross(SS2D)": "MPB is shown in Figure 3. Features are modeled over long distances by SS2D in the VSS block. Subsequent to the VSS block, the pointwise convolut",
+  "split_disjoint": "with the stipulated guidelines. The number of images constituting the training, validation, and testing subset is 3500, 500 and 1500, respectively. Figure 6. Details of t",
+  "params": "apability for remote sensing segmentation tasks by updating a limited number of trainable parameters. (3) Two modules for multi-scale feature fusion, MPB and LAS, are des",
+  "latency": "erence. As shown in Figure 11, the proposed model demonstrated slower inference speeds in comparison to alternative models, achieving an average frame rate"
+ },
+ "10.1109/jstars.2025.3607777": {
+  "scan:2D-bi/cross(SS2D)": "scan merging operation sums and merges the feature sequences from the four directions, restoring the output image to the same dimensions as the input imag",
+  "params": "he feature with shape [B, L, D] (batch size, token length, dimension) Params: A, the nn.Parameter; D, the nn.Parameter Operator: Linear(.), the li",
+  "flops": "tion efﬁciency are frames per second (FPS), ﬂoating point operations (FLOPs), and parameter size. FPS refers to the number of images processed pe",
+  "latency": "taset. The primary metrics used to compare segmentation efﬁciency are frames per second (FPS), ﬂoating point operations (FLOPs), and parameter size. FPS refe"
+ },
+ "10.1109/jstars.2025.3624209": {
+  "scan:2D-bi/cross(SS2D)": "complexity. Similarly, Zhu et al. [45] demonstrated the potential of bidirectional Mamba blocks as a new general-purpose vision backbone, out- performing esta",
+  "scan:multi-dir/spiral": "tively, achiev- ing dimensionality compression in both the width and height directions. The resulting four features are denoted as Xi H−avg, Xi H−max, Xi W",
+  "params": "is To quantitatively analyze the model complexity, we report both the number of parameters and computational cost for all compared methods, using an input resol",
+  "flops": "PSM has brought an overhead of 5.39 M in terms of parameters and 3.67 GFLOPs in terms of FLOPs. Although module DPSM introduces the largest num- b"
+ },
+ "10.1109/jstars.2026.3688472": {
+  "scan:2D-bi/cross(SS2D)": "gmentation tasks in remote sens- ing images. VisionMamba [30] employs bidirectional Mamba blocks for efﬁcient visual data processing, offering faster and morem",
+  "scan:multi-dir/spiral": "= (Ppm −Ptm)2, m ∈{1, 2} (4) where m = 1 denotes the row coordinate (height direction), and m = 2 denotes the column coordinate (width direction). Unlike ﬁ",
+  "params": "We evaluate complexity anal- ysis through the following metrics: the number of parameters per model (M), ﬂoating-point operations per second (FLOPs), frames pe",
+  "flops": "ber of parameters per model (M), ﬂoating-point operations per second (FLOPs), frames per second (FPS), and memory usage (GB). All data were obtai",
+  "latency": "arameters per model (M), ﬂoating-point operations per second (FLOPs), frames per second (FPS), and memory usage (GB). All data were obtained on a single NVID",
+  "vram": "ing-point operations per second (FLOPs), frames per second (FPS), and memory usage (GB). All data were obtained on a single NVIDIA 4090D GPU, with resul"
+ },
+ "10.3390/rs18142293": {
+  "scan:2D-bi/cross(SS2D)": "ross multi-source study areas. This module combines a direction-aware 2D selective scanning (SS2D) expert with a shared large-kernel convolutional path",
+  "scan:multi-dir/spiral": "SS2D) expert with a shared large-kernel convolutional path to capture omnidirectional long- range dependencies. Then, the decoder is employed to progress",
+  "params": "ontinuous receptive field equivalent to 21 × 21 with an extremely low number of parameters. This shared branch acts as a “structural anchor” within the network,",
+  "flops": "nce metrics, Paras (m) and Giga Floating-point Operations Per Second (GFLOPs) are employed to evaluate the computational complexity of all models"
+ },
+ "10.3390/rs17152639": {
+  "scan:2D-bi/cross(SS2D)": "ementations, while VMamba [24] adapts this to 2D spatial modeling via SS2D modules. In remote sensing, recent works, including Samba, ChangeMamb",
+  "split_disjoint": "It covers diverse geographic regions across the globe and consists of 120 training images and 30 test images. • GF1MS-WHU is derived from the GF-1 satellite with an 8 m r",
+  "params": "nce across both binary and multi-class settings, while requiring only 4.4M parameters and 1.3G multiply–accumulate operations. These results highlight FEMN",
+  "flops": "IoU on the L8 Biome dataset with only 4.4 million parameters and 1.3G MACs, confirming its practical value for operational deployment. Our main",
+  "latency": "rade-off between speed and accuracy. Although SCTNet reaches a higher throughput (1047 img/s), its segmentation quality is notably lower. FEMNet also",
+  "vram": "56 inputs (batch size 1) requires 548 MB of GPU memory as measured by gpustat. This enables efficient deployment on memory-limited platforms such a"
+ },
+ "10.3390/s25247414": {
+  "params": "l efficiency comparison of Transformer Fusion vs. MambaFusion. Method Params (M) GFLOPS Inference Time (ms) Input Size Transformer Fusion 28.6 64.",
+  "flops": "y comparison of Transformer Fusion vs. MambaFusion. Method Params (M) GFLOPS Inference Time (ms) Input Size Transformer Fusion 28.6 64.3 32.7 512",
+  "latency": "rison of Transformer Fusion vs. MambaFusion. Method Params (M) GFLOPS Inference Time (ms) Input Size Transformer Fusion 28.6 64.3 32.7 512 × 512 MambaFusi"
+ }
+}

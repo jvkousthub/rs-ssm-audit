@@ -1,0 +1,21 @@
+{
+ "unresolved": [
+  "10.48550/arxiv.2405.10530"
+ ],
+ "resolved_titles": {
+  "10.4231/R7RX991C": "220 Band AVIRIS Hyperspectral Image Data Set: June 12, 1992 Indian Pine Test Site 3",
+  "10.5194/isprsannals-I-3-293-2012": "",
+  "10.1109/JSTARS.2014.2305441": "",
+  "10.1109/JSTARS.2019.2911113": "",
+  "10.1016/j.rse.2020.112012": "",
+  "10.1016/j.isprsjprs.2020.05.009": "",
+  "10.1109/TGRS.2016.2616489": "",
+  "10.1109/LGRS.2019.2895697": "",
+  "2312.00752": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "2401.09417": "Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model",
+  "2401.10166": "VMamba: Visual State Space Model",
+  "2110.08733": "LoveDA: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation",
+  "1905.12886": "iSAID: A Large-scale Dataset for Instance Segmentation in Aerial Images",
+  "2210.10732": "OpenEarthMap: A Benchmark Dataset for Global High-Resolution Land Cover Mapping"
+ }
+}

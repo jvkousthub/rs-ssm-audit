@@ -1,0 +1,64 @@
+{
+ "identified": {
+  "openalex": 2800,
+  "arxiv": 207,
+  "s2": 1878
+ },
+ "identified_total": 4885,
+ "duplicates_removed": 2363,
+ "screened": 2522,
+ "excluded_title_abstract": {
+  "off_topic": 10,
+  "peer_review_record": 19,
+  "no_rs": 220,
+  "ssm_not_central": 362,
+  "no_ssm": 276,
+  "medical": 18
+ },
+ "included_rs_ssm": 1617,
+ "surveys": 12,
+ "methods": 1605,
+ "methods_by_task": {
+  "cd": 197,
+  "sr": 93,
+  "cls": 407,
+  "seg": 276,
+  "det": 160,
+  "other": 352,
+  "pan": 85,
+  "sar": 35
+ },
+ "audit_cls_seg": 531,
+ "audit_no_oa_fulltext": 269,
+ "audit_eligible_oa": 262,
+ "audit_selected": 52,
+ "fulltext": {
+  "ranked_pool_per_task": {
+   "cls": 45,
+   "seg": 70
+  },
+  "reports_sought": 82,
+  "not_retrieved": {
+   "not_pdf(html/landing)": 5,
+   "http_202": 8,
+   "http_403": 13
+  },
+  "assessed_for_eligibility": 56,
+  "excluded": {
+   "ft_survey_not_method": 1,
+   "ft_infrastructure_inspection_not_EO": 1,
+   "ft_restoration_or_ground_based": 1,
+   "ft_medical": 1,
+   "ft_no_standard_dataset": 1,
+   "ft_not_remote_sensing": 1
+  },
+  "duplicates_removed": {
+   "duplicate_record(preprint_of_included_journal)": 1,
+   "duplicate_record(skipped)": 1
+  },
+  "included": 50,
+  "included_cls": 25,
+  "included_seg": 25,
+  "not_needed_after_target": 31
+ }
+}

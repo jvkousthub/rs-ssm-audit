@@ -1,0 +1,116 @@
+task,rank,title,outcome
+cls,1,SpectralMamba: Computationally Efficient Mamba for Hyperspectral Image Classification,included
+cls,2,MambaHSI: Spatial–Spectral Mamba for Hyperspectral Image Classification,included
+cls,3,S 2 Mamba: A Spatial–Spectral State Space Model for Hyperspectral Image Classification,included
+cls,4,MSFMamba: Multiscale Feature Fusion State Space Model for Multisource Remote Sensing Image Classification,included
+cls,5,3DSS-Mamba: 3D-Spectral-Spatial Mamba for Hyperspectral Image Classification,included
+cls,6,Spectral-Spatial Mamba for Hyperspectral Image Classification,included
+cls,7,Mamba-in-Mamba: Centralized Mamba-Cross-Scan in Tokenized Mamba Model for Hyperspectral image classification,included
+cls,8,IGroupSS-Mamba: Interval Group Spatial–Spectral Mamba for Hyperspectral Image Classification,included
+cls,9,Spatial–spectral morphological mamba for hyperspectral image classification,included
+cls,10,DualMamba: A Lightweight Spectral–Spatial Mamba-Convolution Network for Hyperspectral Image Classification,included
+cls,11,A local enhanced mamba network for hyperspectral image classification,not_retrieved:not_pdf(html/landing)
+cls,12,GraphMamba: An Efficient Graph Structure Learning Vision Mamba for Hyperspectral Image Classification,included
+cls,13,FAHM: Frequency-Aware Hierarchical Mamba for Hyperspectral Image Classification,included
+cls,14,WaveMamba: Spatial-Spectral Wavelet Mamba for Hyperspectral Image Classification,included
+cls,15,SpectralMamba: Efficient Mamba for Hyperspectral Image Classification,duplicate_record(preprint_of_included_journal)
+cls,16,MambaMoE: Mixture-of-spectral-spatial-experts state space model for hyperspectral image classification,included
+cls,17,Semi-Mamba: Mamba-Driven Semi-Supervised Multimodal Remote Sensing Feature Classification,not_retrieved:http_202
+cls,18,M³amba: CLIP-Driven Mamba Model for Multi-Modal Remote Sensing Classification,included
+cls,19,Multi-head spatial-spectral mamba for hyperspectral image classification,included
+cls,20,DEMUNet: Dual Encoder Mamba U-Net for Hyperspectral Image Classification,not_retrieved:http_202
+cls,21,Semantic Tokenization-Based Mamba for Hyperspectral Image Classification,not_retrieved:http_202
+cls,22,S2PW-Mamba: Pinwheel and wavelet-based spatial-spectral mamba for hyperspectral image classification,not_retrieved:http_403
+cls,23,A Light-Weighted Fusion Vision Mamba for Multimodal Remote Sensing Data Classification,included
+cls,24,HyperspectralMamba: A Novel State Space Model Architecture for Hyperspectral Image Classification,included
+cls,25,PolicyMamba: Localized Policy Attention With State Space Model for Land Cover Classification,not_retrieved:http_403
+cls,26,GraphMamba: Graph Tokenization Mamba for Hyperspectral Image Classification,included
+cls,27,AFA–Mamba: Adaptive Feature Alignment with Global–Local Mamba for Hyperspectral and LiDAR Data Classification,included
+cls,28,GMambaHSI: Group-based visual state space model for hyperspectral image classification,not_retrieved:not_pdf(html/landing)
+cls,29,Multimodal Fusion Mamba Network for Joint Land Cover Classification Using Hyperspectral and LiDAR Data,included
+cls,30,MRFP-Mamba: Multi-Receptive Field Parallel Mamba for Hyperspectral Image Classification,included
+cls,31,Spatial and Spectral Structure-Aware Mamba Network for Hyperspectral Image Classification,included
+cls,32,SpecSpatMamba: an efficient hyperspectral image classification method integrating spectral-spatial dual-path and state space model,not_retrieved:not_pdf(html/landing)
+cls,33,SSDMamba: A spectral–spatial dual-branch mamba for hyperspectral image classification,not_retrieved:http_403
+cls,34,SSA-Mamba: Spatial-Spectral Attentive State Space Model for Hyperspectral Image Classification,not_retrieved:http_202
+cls,35,SSUM: Spatial–Spectral Unified Mamba for Hyperspectral Image Classification,included
+cls,36,Sparse Deformable Mamba for Hyperspectral Image Classification,included
+cls,37,HyperSMamba: A Lightweight Mamba for Efficient Hyperspectral Image Classification,not_needed(target_reached)
+cls,38,EchoMamba: A new Mamba model for fast and efficient hyperspectral image classification,not_needed(target_reached)
+cls,39,Bidirectional Mamba with Dual-Branch Feature Extraction for Hyperspectral Image Classification,not_needed(target_reached)
+cls,40,"ConvViTMamba: efficient multiscale convolution, Transformer, and Mamba-based sequence modelling for hyperspectral image classification",not_needed(target_reached)
+cls,41,LMamba: Local-Guided Mamba with Multi-Scale Filtering for Hyperspectral Image Classification,not_needed(target_reached)
+cls,42,PGSMamba: Prompt-Guided Shuffle State Space Model for Hyperspectral Image Classification,not_needed(target_reached)
+cls,43,Joint Classification of Hyperspectral and LiDAR Data Based on Dynamic Sparse-Dense Transformer and Mamba,not_needed(target_reached)
+cls,44,Global–Local Mamba-Based Dual-Modality Fusion for Hyperspectral and LiDAR Data Classification,not_needed(target_reached)
+cls,45,Spectral–Spatial Feature Extraction Network With SSM–CNN for Hyperspectral–Multispectral Image Collaborative Classification,not_needed(target_reached)
+seg,1,RS 3 Mamba: Visual State Space Model for Remote Sensing Image Semantic Segmentation,included
+seg,2,CM-UNet: Hybrid CNN-Mamba UNet for Remote Sensing Image Semantic Segmentation,included
+seg,3,Samba: Semantic segmentation of remotely sensed images with state space model,included
+seg,4,UNetMamba: An Efficient UNet-Like Mamba for Semantic Segmentation of High-Resolution Remote Sensing Images,included
+seg,5,Rethinking Scanning Strategies With Vision Mamba in Semantic Segmentation of Remote Sensing Imagery: An Experimental Study,included
+seg,6,GLVMamba: A Global–Local Visual State-Space Model for Remote Sensing Image Segmentation,not_retrieved:http_403
+seg,7,Remote Sensing Image Segmentation Using Vision Mamba and Multi-Scale Multi-Frequency Feature Fusion,included
+seg,8,A Novel Mamba Architecture with a Semantic Transformer for Efficient Real-Time Remote Sensing Semantic Segmentation,included
+seg,9,A crack detection and quantification framework for high‐resolution images using Mamba and unmanned devices,not_retrieved:http_403
+seg,10,"Mamba for Remote Sensing: Architectures, Hybrid Paradigms, and Future Directions",excluded:ft_survey_not_method
+seg,11,PPMamba: A Pyramid Pooling Local Auxiliary SSM-based Model for Remote Sensing Image Semantic Segmentation,included
+seg,12,MFMamba: A Mamba-Based Multi-Modal Fusion Network for Semantic Segmentation of Remote Sensing Images,included
+seg,13,SwinMamba: A hybrid local–global mamba framework for enhancing semantic segmentation of remotely sensed images,included
+seg,14,Multimodal cross fusion Mamba network for remote sensing image semantic segmentation with complementary masked self-supervision,not_retrieved:http_403
+seg,15,AfaMamba: Adaptive Feature Aggregation With Visual State Space Model for Remote Sensing Images Semantic Segmentation,not_retrieved:http_202
+seg,16,GLoU-MiT: Lightweight Global-Local Mamba-Guided U-mix transformer for UAV-based pavement crack segmentation,excluded:ft_infrastructure_inspection_not_EO
+seg,17,EGCM-UNet: Edge Guided Hybrid CNN-Mamba UNet for farmland remote sensing image semantic segmentation,not_retrieved:http_403
+seg,18,OSDMamba: Enhancing Oil Spill Detection From Remote Sensing Images Using Selective State-Space Model,included
+seg,19,TEBS: Temperature–Emissivity–Driven band selection for thermal infrared hyperspectral image classification with structured State-Space model and gated attention,not_retrieved:http_403
+seg,20,BRSMamba: Boundary-Aware Mamba for Forest and Shrub Segmentation From Diverse Satellite Imagery,included
+seg,21,MMFNet: A Mamba-Based Multimodal Fusion Network for Remote Sensing Image Semantic Segmentation,included
+seg,22,Hybrid Attention Driven CNN-Mamba Multimodal Fusion Network for Remote Sensing Image Semantic Segmentation,not_retrieved:http_202
+seg,23,DehazeMamba: SAR-Guided Optical Remote Sensing Image Dehazing With Adaptive State Space Model,excluded:ft_restoration_or_ground_based
+seg,24,A Multilevel Multimodal Hybrid Mamba-Large Strip Convolution Network for Remote Sensing Semantic Segmentation,included
+seg,25,Relational Structure-Aware Mamba Network for Semantic Segmentation of Remote Sensing Images,included
+seg,26,Byte Latent Mamba With State Space and Knowledge Distillation for Hyperspectral Image Classification,not_retrieved:http_403
+seg,27,MambaRSIS: Context-aware multi-scale feature aggregation with selective state space model for remote sensing instance segmentation,not_retrieved:not_pdf(html/landing)
+seg,28,Semantic Segmentation of Clouds and Cloud Shadows Using State Space Models,included
+seg,29,CloudMamba: An Uncertainty-Guided Dual-Scale Mamba Network for Cloud Detection in Remote Sensing Imagery,included
+seg,30,CVMFusion: ConvNeXtV2 and Visual Mamba Fusion for Remote Sensing Segmentation,included
+seg,31,D2Mamba: A mamba-based method for floodway obstructions segmentation from multispectral satellite imagery,not_retrieved:http_403
+seg,32,Visual state space models with spiral selective scan for referring remote-sensing image segmentation,not_retrieved:http_403
+seg,33,MDN: Mamba-Driven Dualstream Network For Medical Hyperspectral Image Segmentation,excluded:ft_medical
+seg,34,LMVMamba: A Hybrid U-Shape Mamba for Remote Sensing Segmentation with Adaptation Fine-Tuning,included
+seg,35,Frequency and Prompt Learning Cooperation Enhanced Mamba for Remote Sensing Semantic Segmentation,included
+seg,36,kMetha-Mamba: K-means clustering mamba for methane plumes segmentation,not_retrieved:http_403
+seg,37,Semantic-Geometric Consistency-Enforcing With Mamba-Augmented Network for Remote Sensing Image Segmentation,included
+seg,38,WASP-Mamba: A Wavelet-Enhanced Mamba Framework for Remote Sensing Semantic Segmentation,not_retrieved:not_pdf(html/landing)
+seg,39,CAAMFormer: Cross-Attention Augmented Mamba Network for Remote Sensing Semantic Segmentation,included
+seg,40,CGM 2 Net: Cloud-Guided Mamba-Based Multitask Network for Multimodal Remote Sensing Semantic Segmentation and Cloud Removal,not_retrieved:http_202
+seg,41,VFM-MoME: A Remote Sensing Landslide Image Segmentation Network Guided by a Visual Foundation Model and a Mixture of Mamba Experts,included
+seg,42,Conditional Diffusion-Guided Visual State Space Model for Semantic Segmentation of Optical Remote Sensing Images,not_retrieved:http_202
+seg,43,HR-Mamba: Building Footprint Segmentation with Geometry-Driven Boundary Regularization,excluded:ft_no_standard_dataset
+seg,44,MPCM-Net: A Multiscale Network That Integrates Partial Attention Convolution With Mamba for Ground-Based Cloud Image Segmentation,excluded:ft_not_remote_sensing
+seg,45,TriM-Net: Trinityformer-Mamba fusion for road extraction in remote sensing,not_retrieved:http_403
+seg,46,FEMNet: A Feature-Enriched Mamba Network for Cloud Detection in Remote Sensing Imagery,included
+seg,47,HyMambaNet: Efficient Remote Sensing Water Extraction Method Combining State Space Modeling and Multi-Scale Features,included
+seg,48,PathMamba: A Hybrid Mamba-Transformer for Topologically Coherent Road Segmentation in Satellite Imagery,not_needed(target_reached)
+seg,49,A Multi-Scale Feature Fusion Dual-Branch Mamba-CNN Network for Landslide Extraction,not_needed(target_reached)
+seg,50,GWSC-SegMamba: Gate Wavelet Spatial Convolution Enhanced State Space Model for Multi-Temporal Agricultural Land Segmentation,not_needed(target_reached)
+seg,51,State-Space Model Meets Linear Attention: A Hybrid Architecture for Internal Wave Segmentation,not_needed(target_reached)
+seg,52,FSCM: Frequency-Enhanced Spatial-Spectral Coupled Mamba for Infrared Hyperspectral Image Colorization,not_needed(target_reached)
+seg,53,FFDMamba: Feature Frequency Decoupling Mamba for High-Resolution Remote Sensing Semantic Segmentation,not_needed(target_reached)
+seg,54,MPLNet: Mamba prompt learning network for semantic segmentation of remote sensing images of traditional villages,not_needed(target_reached)
+seg,55,MSMamba: A Multi-Semantic Mamba Framework for Referring Remote Sensing Image Segmentation,not_needed(target_reached)
+seg,56,Frequency-Enhanced and Multimodal Fusion Visual State Space Model for Tree Crown Segmentation Using UAV Remote Sensing Images,not_needed(target_reached)
+seg,57,State-Space-Based Mamba and Convolutional Neural Network Integration for Anthropogenic Geomorphic Feature Extraction from Land Surface Parameters,not_needed(target_reached)
+seg,58,CrownViM: Context Clustering Meets Vision Mamba for Precise Tree Crown Segmentation in Aerial RGB Imagery,not_needed(target_reached)
+seg,59,VMMT-Net: A Dual-Branch Parallel Network Combining Visual State Space Model and Mix Transformer for Land–Sea Segmentation of Remote Sensing Images,not_needed(target_reached)
+seg,60,"Multi-level fusion of CNN and Mamba for floatable plastics mapping along high-speed railway: a case study of the Beijing-Shanghai high-speed railway, China",not_needed(target_reached)
+seg,61,TM-KAN:A Dual-Branch Encoder with Transformer and Mamba for Remote Sensing Image Semantic Segmentation using KAN-based Decoder,not_needed(target_reached)
+seg,62,MambaMPD: a mamba-driven segmentation framework for marine pollution detection from remote sensing imagery,not_needed(target_reached)
+seg,63,Fluxamba: Topology-Aware Anisotropic State Space Models for Geological Lineament Segmentation in Multi-Source Remote Sensing,not_needed(target_reached)
+seg,64,Axial-Relation-Guided Fusion State-Space Model for Optical-Elevation Sensing Image Segmentation,not_needed(target_reached)
+seg,65,RS3Mamba: Visual State Space Model for Remote Sensing Images Semantic Segmentation,duplicate_record(skipped)
+seg,66,DTF-Mamba: Dynamic Clustering and Topology-Aware Frequency-Enhanced Mamba Network for Remote Sensing Segmentation,not_needed(target_reached)
+seg,67,Dual Category-Guided Spatial Mamba Network for Remote Sensing Semantic Segmentation,not_needed(target_reached)
+seg,68,RFM-UNet: Hybrid Frequency–Mamba UNet for Remote-Sensing Road Extraction,not_needed(target_reached)
+seg,69,Boundary-Guided Mamba Network for Semantic Segmentation of High-Resolution Remote Sensing Images,not_needed(target_reached)
+seg,70,LS-Mamba: Spatial-Spectral Mamba for Multispectral Cloud Image Semantic Segmentation,not_needed(target_reached)

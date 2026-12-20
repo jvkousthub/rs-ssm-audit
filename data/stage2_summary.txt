@@ -1,0 +1,11 @@
+FULLTEXT  sought=82 not_retrieved=26 {'not_pdf(html/landing)': 5, 'http_202': 8, 'http_403': 13}
+          assessed=56 excluded=6 {'ft_survey_not_method': 1, 'ft_infrastructure_inspection_not_EO': 1, 'ft_restoration_or_ground_based': 1, 'ft_medical': 1, 'ft_no_standard_dataset': 1, 'ft_not_remote_sensing': 1}
+INCLUDED  N=50 (cls=25, seg=25)
+ALL  split: random=16% disjoint/official=32% mixed=4% NR=48% leak-note=2%
+     multi-seed=20% (runs stated=10%) params=88% FLOPs=66% latency=36% VRAM=18% profiler=2% kernel-note=0% code=42%
+CLS  split: random=32% disjoint/official=8% mixed=4% NR=56% leak-note=4%
+     multi-seed=40% (runs stated=20%) params=84% FLOPs=52% latency=48% VRAM=8% profiler=4% kernel-note=0% code=48%
+SEG  split: random=0% disjoint/official=56% mixed=4% NR=40% leak-note=0%
+     multi-seed=0% (runs stated=0%) params=92% FLOPs=80% latency=24% VRAM=28% profiler=0% kernel-note=0% code=36%
+SCAN      2D-bi/cross(SS2D)=39 hybrid=31 1D-spectral=21 multi-dir/spiral=20 3D-spectral-spatial=16 1D-raster/vanilla-SSM=1 NR=1
+BIB       entries=72 unresolved=1 ['(bib not rebuilt)']

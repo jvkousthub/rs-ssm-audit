@@ -1,0 +1,8 @@
+paper_id,field,new_value,note
+10.3390/s25247414,scan,1D-raster/vanilla-SSM+hybrid,"Full-text check: S6 selective scan over flattened features fused with multi-scale CNN branch; no multi-directional scan described"
+10.3390/rs17173120,latency,N,"Full-text check: only qualitative mention; no measured latency/FPS"
+arXiv:2509.20918,latency,N,"Full-text check: only qualitative mention; no measured latency/FPS"
+10.1109/jstars.2025.3650425,latency,N,"Full-text check: 'inference speed' in background prose; FPS hits were 'FPs' (false positives)"
+10.3390/rs16244653,latency,Y,"Verification sample: Sect. 4.1 and Table 11 compare measured run time of SSUM against Transformer baselines"
+arXiv:2408.01372,latency,Y,"Verification sample: Fig. 5 reports measured training time across data ratios and patch sizes"
+10.3390/rs17193367,params,N,"Verification sample: parameters mentioned only in prose (LoRA, trainable parameters); no parameter count reported"

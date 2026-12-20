@@ -1,0 +1,138 @@
+[
+ {
+  "authors": [
+   "Ahmad, Muhammad",
+   "Distefano, Salvatore",
+   "Khan, Adil Mehmood",
+   "Mazzara, Manuel",
+   "Li, Chenyu",
+   "Li, Hao",
+   "Aryal, Jagannath",
+   "Ding, Yao",
+   "Vivone, Gemine",
+   "Hong, Danfeng"
+  ],
+  "title": "A comprehensive survey for Hyperspectral Image Classification: The evolution from conventional to transformers and Mamba models",
+  "year": 2025,
+  "venue": "Neurocomputing",
+  "doi": "10.1016/j.neucom.2025.130428",
+  "arxiv": "2404.14955",
+  "cites": 169,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Bao, Muyi",
+   "Lyu, Shuchang",
+   "Xu, Zhaoyang",
+   "Zhou, Huiyu",
+   "Ren, Jinchang",
+   "Xiang, Shiming",
+   "Li, Xiangtai",
+   "Cheng, Guangliang"
+  ],
+  "title": "Vision Mamba in Remote Sensing: A Comprehensive Survey of Techniques, Applications and Outlook",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "doi": "10.3390/rs18040594",
+  "arxiv": "2505.00630",
+  "cites": 81,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Yang, Qinzhe",
+   "Liu, Chenyang",
+   "Xu, Jia",
+   "Shi, Zhenwei",
+   "Zou, Zhengxia"
+  ],
+  "title": "State space models meet remote sensing: a survey",
+  "year": 2026,
+  "venue": "Science China Information Sciences",
+  "doi": "10.1007/s11432-025-4780-1",
+  "arxiv": "2606.25329",
+  "cites": 3,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Kumar, Narender",
+   "Kajal, Abhishek",
+   "Kumar, Sunil",
+   "Kumar, Sunil"
+  ],
+  "title": "From CNNs to state space models: A review of small and tiny object detection in aerial imagery",
+  "year": 2026,
+  "venue": "International Journal of Engineering in Computer Science",
+  "doi": "10.33545/26633582.2026.v8.i4a.316",
+  "arxiv": "",
+  "cites": 0,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Sachdeva, Bhawna",
+   "Panda, Jeebananda"
+  ],
+  "title": "A Review on an Optimized Knowledge Distillation Framework with Mamba-U Net Based on SAR for Brain Tumor Detection",
+  "year": 2025,
+  "venue": "2025 2nd International Conference on Advanced Computing and Emerging Technologies (ACET)",
+  "doi": "10.1109/acet67282.2025.11430365",
+  "arxiv": "",
+  "cites": 0,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Chen, Zhan",
+   "Zhu, Enze",
+   "Guo, Zile",
+   "Zhang, Peirong",
+   "Liu, Xiaoxuan",
+   "Wang, Lei",
+   "Zhang, Yidan"
+  ],
+  "title": "Predictive Autonomy for UAV Remote Sensing: A Survey of Video Prediction",
+  "year": 2025,
+  "venue": "Remote Sensing",
+  "doi": "10.3390/rs17203423",
+  "arxiv": "",
+  "cites": 11,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Deng, Ming",
+   "Chen, Yongyi",
+   "Ding, Guanghai",
+   "Li, Shuiwang",
+   "Xie, Xiaolan"
+  ],
+  "title": "Foundation Models for Remote Sensing Semantic Segmentation: A Review of Architectures, Adaptations, and Prospects",
+  "year": 2026,
+  "venue": "Sensors",
+  "doi": "10.3390/s26154671",
+  "arxiv": "",
+  "cites": 1,
+  "verified_by": "crossref"
+ },
+ {
+  "authors": [
+   "Wang, Qiyuan",
+   "Zhang, Shuo",
+   "Yang, Feifei",
+   "Huan, Yu",
+   "Jia, Jianfeng",
+   "Li, Weishuo",
+   "Liu, Dazhong"
+  ],
+  "title": "Few-Shot Hyperspectral Image Classification: A Review of Deep Architectures, Paradigms, and Benchmarks",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "doi": "10.1109/jstars.2026.3728269",
+  "arxiv": "",
+  "cites": 1,
+  "verified_by": "crossref"
+ }
+]

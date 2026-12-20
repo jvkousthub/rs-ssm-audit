@@ -1,0 +1,75 @@
+key,id,year,title
+yao2026tgrs,10.1109/tgrs.2026.3739973,2026,{SpectralMamba}: Computationally Efficient {Mamba} for Hyperspectral Image Classification
+li2024tgrs,10.1109/tgrs.2024.3430985,2024,{MambaHSI}: Spatial--Spectral {Mamba} for Hyperspectral Image Classification
+wang2025tgrs,10.1109/tgrs.2025.3530993,2025,S $^2$ {Mamba}: A Spatial--Spectral State Space Model for Hyperspectral Image Classification
+gao2025tgrs,10.1109/tgrs.2025.3535622,2025,{MSFMamba}: Multiscale Feature Fusion State Space Model for Multisource Remote Sensing Image Classification
+he2024tgrsa,10.1109/tgrs.2024.3472091,2024,{3DSS-Mamba}: {3D}-Spectral-Spatial {Mamba} for Hyperspectral Image Classification
+huang2024x,10.3390/rs16132449,2024,Spectral-Spatial {Mamba} for Hyperspectral Image Classification
+zhou2025neucom,10.1016/j.neucom.2024.128751,2025,{Mamba-in-Mamba}: Centralized {Mamba}-Cross-Scan in Tokenized {Mamba} Model for Hyperspectral image classification
+he2024tgrsb,10.1109/tgrs.2024.3502055,2024,{IGroupSS-Mamba}: Interval Group Spatial--Spectral {Mamba} for Hyperspectral Image Classification
+ahmad2025neucoma,10.1016/j.neucom.2025.129995,2025,Spatial--spectral morphological mamba for hyperspectral image classification
+sheng2025tgrs,10.1109/tgrs.2024.3516817,2025,{DualMamba}: A Lightweight Spectral--Spatial {Mamba}-Convolution Network for Hyperspectral Image Classification
+yang2024tgrs,10.1109/tgrs.2024.3493101,2024,{GraphMamba}: An Efficient Graph Structure Learning Vision {Mamba} for Hyperspectral Image Classification
+zhuang2025jstars,10.1109/jstars.2025.3539791,2025,{FAHM}: Frequency-Aware Hierarchical {Mamba} for Hyperspectral Image Classification
+ahmad2025lgrs,10.1109/lgrs.2024.3506034,2025,{WaveMamba}: Spatial-Spectral Wavelet {Mamba} for Hyperspectral Image Classification
+xu2026inffus,10.1016/j.inffus.2025.103811,2026,{MambaMoE}: Mixture-of-spectral-spatial-experts state space model for hyperspectral image classification
+cao2025tcsvt,10.1109/tcsvt.2025.3549750,2025,{M$^3$amba}: {CLIP}-Driven {Mamba} Model for Multi-Modal Remote Sensing Classification
+ahmad2025x,10.1080/2150704x.2025.2461330,2025,Multi-head spatial-spectral mamba for hyperspectral image classification
+he2025jstars,10.1109/jstars.2025.3598755,2025,A Light-Weighted Fusion Vision {Mamba} for Multimodal Remote Sensing Data Classification
+liao2025x,10.3390/rs17152577,2025,{HyperspectralMamba}: A Novel State Space Model Architecture for Hyperspectral Image Classification
+ahmad2025tetc,10.1109/tetc.2025.3626943,2025,{GraphMamba}: Graph Tokenization {Mamba} for Hyperspectral Image Classification
+li2024x,10.3390/rs16214050,2024,{AFA}--Mamba: Adaptive Feature Alignment with Global--Local {Mamba} for Hyperspectral and {LiDAR} Data Classification
+pan2025jstars,10.1109/jstars.2025.3585640,2025,Multimodal Fusion {Mamba} Network for Joint Land Cover Classification Using Hyperspectral and {LiDAR} Data
+yang2025x,10.3390/rs17132208,2025,{MRFP-Mamba}: Multi-Receptive Field Parallel {Mamba} for Hyperspectral Image Classification
+zhang2025xa,10.3390/rs17142489,2025,Spatial and Spectral Structure-Aware {Mamba} Network for Hyperspectral Image Classification
+lu2024x,10.3390/rs16244653,2024,{SSUM}: Spatial--Spectral Unified {Mamba} for Hyperspectral Image Classification
+xu2025lgrs,10.1109/lgrs.2025.3587256,2025,Sparse Deformable {Mamba} for Hyperspectral Image Classification
+ma2024lgrs,10.1109/lgrs.2024.3414293,2024,{RS} $^3$ {Mamba}: Visual State Space Model for Remote Sensing Image Semantic Segmentation
+zhu2024heliyon,10.1016/j.heliyon.2024.e38495,2024,{Samba}: Semantic segmentation of remotely sensed images with state space model
+zhu2025lgrs,10.1109/lgrs.2024.3505193,2025,{UNetMamba}: An Efficient {UNet}-Like {Mamba} for Semantic Segmentation of High-Resolution Remote Sensing Images
+zhu2024jstars,10.1109/jstars.2024.3472296,2024,Rethinking Scanning Strategies With Vision {Mamba} in Semantic Segmentation of Remote Sensing Imagery: An Experimental Study
+cao2025x,10.3390/rs17081390,2025,Remote Sensing Image Segmentation Using Vision {Mamba} and Multi-Scale Multi-Frequency Feature Fusion
+ding2024x,10.3390/rs16142620,2024,A Novel {Mamba} Architecture with a Semantic {Transformer} for Efficient Real-Time Remote Sensing Semantic Segmentation
+hu2025x,10.1561/116.20250012,2025,{PPMamba}: A Pyramid Pooling Local Auxiliary {SSM}-based Model for Remote Sensing Image Semantic Segmentation
+wang2024x,10.3390/s24227266,2024,{MFMamba}: A {Mamba}-Based Multi-Modal Fusion Network for Semantic Segmentation of Remote Sensing Images
+zhu2026x,10.1016/j.dsp.2026.106029,2026,{SwinMamba}: A hybrid local--global mamba framework for enhancing semantic segmentation of remotely sensed images
+chen2025lgrs,10.1109/lgrs.2025.3583965,2025,{OSDMamba}: Enhancing Oil Spill Detection From Remote Sensing Images Using Selective State-Space Model
+he2026jstars,10.1109/jstars.2025.3650425,2026,{BRSMamba}: Boundary-Aware {Mamba} for Forest and Shrub Segmentation From Diverse Satellite Imagery
+qiu2025x,10.3390/s25196225,2025,{MMFNet}: A {Mamba}-Based Multimodal Fusion Network for Remote Sensing Image Semantic Segmentation
+yan2025x,10.3390/rs17152696,2025,A Multilevel Multimodal Hybrid {Mamba}-Large Strip Convolution Network for Remote Sensing Semantic Segmentation
+wang2026jstarsa,10.1109/jstars.2026.3650916,2026,Relational Structure-Aware {Mamba} Network for Semantic Segmentation of Remote Sensing Images
+zhang2025xb,10.3390/rs17173120,2025,Semantic Segmentation of Clouds and Cloud Shadows Using State Space Models
+yang2026tgrs,10.1109/tgrs.2026.3692608,2026,{CloudMamba}: An Uncertainty-Guided Dual-Scale {Mamba} Network for Cloud Detection in Remote Sensing Imagery
+wang2026x,10.3390/s26020640,2026,{CVMFusion}: {ConvNeXtV2} and Visual {Mamba} Fusion for Remote Sensing Segmentation
+li2025x,10.3390/rs17193367,2025,{LMVMamba}: A Hybrid U-Shape {Mamba} for Remote Sensing Segmentation with Adaptation Fine-Tuning
+zheng2026jstars,10.1109/jstars.2025.3607777,2026,Frequency and Prompt Learning Cooperation Enhanced {Mamba} for Remote Sensing Semantic Segmentation
+huang2025jstars,10.1109/jstars.2025.3624209,2025,Semantic-Geometric Consistency-Enforcing With {Mamba}-Augmented Network for Remote Sensing Image Segmentation
+wang2026jstarsb,10.1109/jstars.2026.3688472,2026,{CAAMFormer}: Cross-Attention Augmented {Mamba} Network for Remote Sensing Semantic Segmentation
+liu2026x,10.3390/rs18142293,2026,{VFM-MoME}: A Remote Sensing Landslide Image Segmentation Network Guided by a Visual Foundation Model and a Mixture of {Mamba} Experts
+liu2025xa,10.3390/rs17152639,2025,{FEMNet}: A Feature-Enriched {Mamba} Network for Cloud Detection in Remote Sensing Imagery
+liu2025xb,10.3390/s25247414,2025,{HyMambaNet}: Efficient Remote Sensing Water Extraction Method Combining State Space Modeling and Multi-Scale Features
+ahmad2025neucomb,10.1016/j.neucom.2025.130428,2025,A comprehensive survey for Hyperspectral Image Classification: The evolution from conventional to transformers and {Mamba} models
+bao2026x,10.3390/rs18040594,2026,"Vision {Mamba} in Remote Sensing: A Comprehensive Survey of Techniques, Applications and Outlook"
+yang2026x,10.1007/s11432-025-4780-1,2026,State space models meet remote sensing: a survey
+kumar2026x,10.33545/26633582.2026.v8.i4a.316,2026,From CNNs to state space models: A review of small and tiny object detection in aerial imagery
+chen2025x,10.3390/rs17203423,2025,Predictive Autonomy for {UAV} Remote Sensing: A Survey of Video Prediction
+deng2026x,10.3390/s26154671,2026,"Foundation Models for Remote Sensing Semantic Segmentation: A Review of Architectures, Adaptations, and Prospects"
+wang2026jstarsc,10.1109/jstars.2026.3728269,2026,"Few-Shot Hyperspectral Image Classification: A Review of Deep Architectures, Paradigms, and Benchmarks"
+baumgardner2015band,10.4231/R7RX991C,2015,"220 Band {AVIRIS} Hyperspectral Image Data Set: June 12, 1992 Indian Pine Test Site 3"
+rottensteiner2012isprsannals,10.5194/isprsannals-i-3-293-2012,2012,THE {ISPRS} BENCHMARK ON URBAN OBJECT CLASSIFICATION AND {3D} BUILDING RECONSTRUCTION
+debes2014jstars,10.1109/jstars.2014.2305441,2014,Hyperspectral and {LiDAR} Data Fusion: Outcome of the 2013 {GRSS} Data Fusion Contest
+xu2019jstars,10.1109/jstars.2019.2911113,2019,Advanced Multi-Sensor Optical Remote Sensing for Urban Land Use and Land Cover Classification: Outcome of the 2018 {IEEE} {GRSS} Data Fusion Contest
+zhong2020x,10.1016/j.rse.2020.112012,2020,{WHU-Hi}: {UAV}-borne hyperspectral with high spatial resolution ({H2}) benchmark datasets and classifier for precise crop identification based on dee
+lyu2020isprsjprs,10.1016/j.isprsjprs.2020.05.009,2020,{UAVid}: A semantic segmentation dataset for {UAV} imagery
+liang2017tgrs,10.1109/tgrs.2016.2616489,2017,On the Sampling Strategy for Evaluation of Spectral-Spatial Methods in Hyperspectral Image Classification
+nalepa2019lgrs,10.1109/lgrs.2019.2895697,2019,Validating Hyperspectral Image Segmentation
+gu2023mamba,arXiv:2312.00752,2023,{Mamba}: Linear-Time Sequence Modeling with Selective State Spaces
+zhu2024vision,arXiv:2401.09417,2024,Vision {Mamba}: Efficient Visual Representation Learning with Bidirectional State Space Model
+liu2024vmamba,arXiv:2401.10166,2024,{VMamba}: Visual State Space Model
+wang2021loveda,arXiv:2110.08733,2021,{LoveDA}: A Remote Sensing Land-Cover Dataset for Domain Adaptive Semantic Segmentation
+zamir2019isaid,arXiv:1905.12886,2019,{iSAID}: A Large-scale Dataset for Instance Segmentation in Aerial Images
+xia2022openearthmap,arXiv:2210.10732,2022,{OpenEarthMap}: A Benchmark Dataset for Global High-Resolution Land Cover Mapping
+liu2024unet,arXiv:2405.10530,2024,{CM-UNet}: Hybrid {CNN}-Mamba {UNet} for Remote Sensing Image Semantic Segmentation
+dao2024transformers,arXiv:2405.21060,2024,{Transformers} are {SSMs}: Generalized Models and Efficient Algorithms Through Structured State Space Duality
+gu2021efficiently,arXiv:2111.00396,2021,Efficiently Modeling Long Sequences with Structured State Spaces
+page2021x,10.1136/bmj.n71,2021,The {PRISMA} 2020 statement: an updated guideline for reporting systematic reviews

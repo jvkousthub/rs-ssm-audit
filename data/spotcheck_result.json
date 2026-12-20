@@ -1,0 +1,30 @@
+{
+ "papers": 15,
+ "papers_cls": 8,
+ "papers_seg": 7,
+ "fields_checked": 150,
+ "agree": 147,
+ "disagreements": [
+  {
+   "id": "10.3390/rs16244653",
+   "field": "latency",
+   "rule": "N",
+   "fulltext": "Y"
+  },
+  {
+   "id": "arXiv:2408.01372",
+   "field": "latency",
+   "rule": "N",
+   "fulltext": "Y"
+  },
+  {
+   "id": "10.3390/rs17193367",
+   "field": "params",
+   "rule": "Y",
+   "fulltext": "N"
+  }
+ ],
+ "sample": "random.Random(42); 8 classification + 7 segmentation from audit_table_verified.csv",
+ "method": "Each field compared with the PDF text: evidence snippet for positive flags, keyword-window search for negative flags (scripts/verify_view.py). Performed with LLM assistance on the refined rule set; to be confirmed by the authors.",
+ "status": "pending author confirmation"
+}

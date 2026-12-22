@@ -7,8 +7,8 @@ ROOT = Path(__file__).resolve().parent.parent
 D, PAPER = ROOT / "data", ROOT / "paper"
 SCAN_ORDER = ["2D-bi/cross(SS2D)", "1D-spectral", "multi-dir/spiral", "3D-spectral-spatial", "1D-raster/vanilla-SSM", "NR"]
 SCAN_LABEL = {"2D-bi/cross(SS2D)": "2D bi-/cross-scan (SS2D)", "1D-spectral": "1D spectral scan",
-              "multi-dir/spiral": "Multi-directional / spiral", "3D-spectral-spatial": "3D spectral–spatial",
-              "1D-raster/vanilla-SSM": "1D raster (vanilla SSM)", "NR": "Not described"}
+              "multi-dir/spiral": "Multi-directional / other", "3D-spectral-spatial": "3D spectral–spatial",
+              "1D-raster/vanilla-SSM": "1D raster / token seq.", "NR": "Not described"}
 
 def rows():
     return list(csv.DictReader(open(D / "audit_table_verified.csv", encoding="utf-8")))
@@ -28,9 +28,10 @@ def scans(x):
 def modality(x):
     m = x["modality"]
     if x["task"].startswith("HSI"):
-        return "HSI + LiDAR/SAR" if ("multisource" in m or "SAR" in m) else "HSI only"
-    if "multisource" in m or "SAR" in m: return "Multimodal (DSM/SAR/optical)"
-    if "MSI" in m or "HSI" in m: return "Multispectral"
+        return "HSI + LiDAR/SAR" if "multisource" in m else "HSI only"
+    if "multimodal" in m: return "Multimodal (optical + DSM)"
+    if "SAR" in m: return "SAR"
+    if "MSI" in m: return "Multispectral satellite"
     return "VHR optical (RGB/IRRG)"
 
 METRICS = [  # key, label, predicate
@@ -83,6 +84,13 @@ def compute():
         s[f"{g}-allfour"] = sum(1 for x in r if all(x[k] == "Y" for k in ("params", "flops", "latency", "vram")))
         sc = Counter(t for x in r for t in scans(x))
         for k in SCAN_ORDER: s[f"{g}-scan-{k}"] = sc.get(k, 0)
+        mc = Counter(modality(x) for x in r)
+        for lab, k in (("HSI only", "hsi"), ("HSI + LiDAR/SAR", "hsims"), ("VHR optical (RGB/IRRG)", "vhr"),
+                       ("Multimodal (optical + DSM)", "dsm"), ("SAR", "sar"), ("Multispectral satellite", "msi")):
+            s[f"{g}-mod-{k}"] = mc.get(lab, 0)
+    ja = json.loads((D / "journal_reaudit.json").read_text(encoding="utf-8"))
+    s.update({"preprint": ja["preprint_audited"], "preprint-pub": ja["preprint_with_journal_version"],
+              "reaudit": len(ja["journal_oa_reaudited"]), "reaudit-fail": len(ja["journal_oa_not_retrieved"])})
     return s
 
 def macro_key(k):

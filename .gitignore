@@ -13,3 +13,5 @@ scripts/stage5_audit.py
 # Python
 __pycache__/
 *.pyc
+data/relabel_view.txt
+data/pdfs_journal/

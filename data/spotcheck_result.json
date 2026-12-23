@@ -3,16 +3,10 @@
  "papers_cls": 8,
  "papers_seg": 7,
  "fields_checked": 150,
- "agree": 147,
+ "agree": 148,
  "disagreements": [
   {
    "id": "10.3390/rs16244653",
-   "field": "latency",
-   "rule": "N",
-   "fulltext": "Y"
-  },
-  {
-   "id": "arXiv:2408.01372",
    "field": "latency",
    "rule": "N",
    "fulltext": "Y"
@@ -25,6 +19,23 @@
   }
  ],
  "sample": "random.Random(42); 8 classification + 7 segmentation from audit_table_verified.csv",
- "method": "Each field compared with the PDF text: evidence snippet for positive flags, keyword-window search for negative flags (scripts/verify_view.py). Performed with LLM assistance on the refined rule set; to be confirmed by the authors.",
- "status": "pending author confirmation"
+ "method": "Each field compared with the PDF text: evidence snippet for positive flags, keyword-window search for negative flags (scripts/verify_view.py). Performed with LLM assistance on the refined rule set; to be confirmed by the authors. Latency = inference/test time only; under that definition the MorpMamba rule value (N) is correct, so it is no longer a disagreement.",
+ "status": "pending author confirmation",
+ "sample_ids": [
+  "10.1109/jstars.2025.3585640",
+  "arXiv:2408.14255",
+  "arXiv:2404.08489",
+  "arXiv:2408.01372",
+  "arXiv:2410.05100",
+  "arXiv:2504.09446",
+  "arXiv:2405.12487",
+  "10.3390/rs16244653",
+  "10.1109/jstars.2026.3688472",
+  "10.3390/rs17152639",
+  "10.3390/s26020640",
+  "arXiv:2404.01705",
+  "10.3390/rs17193367",
+  "10.3390/rs17152696",
+  "arXiv:2405.10530"
+ ]
 }

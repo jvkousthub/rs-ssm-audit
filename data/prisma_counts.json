@@ -53,7 +53,7 @@
    "ft_not_remote_sensing": 1
   },
   "duplicates_removed": {
-   "duplicate_record(preprint_of_included_journal)": 1,
+   "duplicate_record(journal_record_of_included_preprint)": 1,
    "duplicate_record(skipped)": 1
   },
   "included": 50,

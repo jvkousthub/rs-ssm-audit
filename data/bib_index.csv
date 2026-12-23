@@ -1,5 +1,5 @@
 key,id,year,title
-yao2026tgrs,10.1109/tgrs.2026.3739973,2026,{SpectralMamba}: Computationally Efficient {Mamba} for Hyperspectral Image Classification
+yao2024x,10.48550/arxiv.2404.08489,2024,{SpectralMamba}: Efficient {Mamba} for Hyperspectral Image Classification
 li2024tgrs,10.1109/tgrs.2024.3430985,2024,{MambaHSI}: Spatial--Spectral {Mamba} for Hyperspectral Image Classification
 wang2025tgrs,10.1109/tgrs.2025.3530993,2025,S $^2$ {Mamba}: A Spatial--Spectral State Space Model for Hyperspectral Image Classification
 gao2025tgrs,10.1109/tgrs.2025.3535622,2025,{MSFMamba}: Multiscale Feature Fusion State Space Model for Multisource Remote Sensing Image Classification

@@ -1,8 +1,8 @@
 # rs-ssm-audit
 
-Code and data for the review *State space models for hyperspectral classification and remote sensing semantic segmentation: a full-text audit of efficiency and evaluation protocols* (Kousthub J V, Saurabh Lingam, Srinivasa Desikan K.E., Anil Kumar R; IIITDM Kurnool), submitted to *Earth Science Informatics*.
+Code and data for the review *State space models for hyperspectral classification and remote sensing semantic segmentation: a full-text audit of efficiency and evaluation protocols* (Kousthub J V, Saurabh Lingam, Srinivasa Desikan K.E., Anil Kumar R; IIITDM Kurnool), manuscript in preparation.
 
-The repository contains the PRISMA-guided harvesting and screening pipeline, the full-text audit rules, and the verified audit table with a short evidence snippet for every positive flag.
+The repository contains the PRISMA-guided harvesting and screening pipeline, the full-text audit rules, and the corrected audit table with a short evidence snippet for every positive flag.
 
 ## Contents
 
@@ -15,8 +15,8 @@ The repository contains the PRISMA-guided harvesting and screening pipeline, the
 | `scripts/paperstats.py`, `stage3_figures.py`, `stage4_build.py` | Aggregate statistics, figures and LaTeX tables used in the article |
 | `data/audit_table_verified.csv` | Final audit table (N = 50): one row per paper, ten rubric fields |
 | `data/audit_evidence.json` | Evidence snippet per positive flag, for checking against the PDF |
-| `data/manual_overrides.csv` | Field-level corrections with a reason for each |
-| `data/spotcheck_result.json` | Result of the stratified 15-paper verification check |
+| `data/manual_overrides.csv` | Field-level corrections with a reason for each, plus scan and modality labels made with a large language model |
+| `data/spotcheck_result.json` | Result of the stratified 15-paper check, carried out with a large language model |
 | `data/prisma_counts.json`, `data/fulltext_log.csv` | PRISMA counts and the per-record full-text log |
 | `data/screened_included.csv`, `data/audit_candidates.csv`, `data/trend.csv` | Screened corpus (metadata only), ranked audit pool, half-yearly trend |
 

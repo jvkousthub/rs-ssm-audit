@@ -1,5 +1,5 @@
 {
- "10.1109/tgrs.2026.3739973": {
+ "arXiv:2404.08489": {
   "scan:1D-spectral": "canning [22], we propose a novel piece-wise sequential scanning (PSS) along the spectral dimension to fully leverage the reflectance characteristics of different types",
   "scan:multi-dir/spiral": "n modifying Mamba for natural image processing by considering spatial multi-directional scanning [22], we propose a novel piece-wise sequential scanning (P",
   "split_disjoint": "steps to determine the train and test set for those datasets without benchmark split. The first step is to apply the SLIC superpixel method to over-segmen",

@@ -1,5 +1,5 @@
 {
- "preprint_audited": 25,
+ "preprint_audited": 26,
  "preprint_with_journal_version": 24,
  "journal_oa_reaudited": [
   "arXiv:2404.18401",
@@ -11,5 +11,5 @@
   "arXiv:2409.06309"
  ],
  "changes": "code Y->N (2404.18401); split NR->random and +GID (2410.05624); params Y->N and +UAVid (2405.08493)",
- "note": "Rules of stage2_audit.audit re-run on the open-access journal PDFs; remaining preprints have closed-access journal versions."
+ "note": "Rules of stage2_audit.audit re-run on the open-access journal PDFs; remaining preprints have closed-access journal versions. SpectralMamba is audited and ranked as arXiv:2404.08489; the TGRS 2026 record has different authors and is not counted as its journal version."
 }

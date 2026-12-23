@@ -123,7 +123,7 @@ def find_vram(t):
 RX_SURV_T = re.compile(r"survey|review|future directions|paradigms", I)
 RX_SURV_A = re.compile(r"(this|our) (paper|article|work|study) (presents|provides|offers|is) (a|an) (comprehensive |systematic |"
                        r"thorough )?(survey|review)|we (comprehensively |systematically )?(survey|review) (the|recent)", I)
-EXPLICIT_DUP = {"2404.08489": "duplicate_record(preprint_of_included_journal)"}
+EXPLICIT_DUP = {"10.1109/tgrs.2026.3739973": "duplicate_record(journal_record_of_included_preprint)"}  # different author list; the audited text is arXiv:2404.08489
 RX_HYB = re.compile(r"(CNN|convolution\w*|transformer|self-attention|attention)[^.]{0,80}(mamba|SSM|state space)|"
                     r"(mamba|SSM|state space)[^.]{0,80}(CNN|convolution|transformer|attention)|hybrid", I)
 
@@ -346,7 +346,7 @@ def main():
             keys = {k for k in (r["arxiv"], r["doi"]) if k}
             if keys & seen: ft_log.append([task, rank, r["title"], "duplicate_record(skipped)"]); continue
             seen |= keys
-            if r["arxiv"] in EXPLICIT_DUP: ft_log.append([task, rank, r["title"], EXPLICIT_DUP[r["arxiv"]]]); continue
+            if r["doi"] in EXPLICIT_DUP: ft_log.append([task, rank, r["title"], EXPLICIT_DUP[r["doi"]]]); continue
             if valid >= TARGET: ft_log.append([task, rank, r["title"], "not_needed(target_reached)"]); continue
             path, st = fetch_pdf(r)
             if not path: ft_log.append([task, rank, r["title"], "not_retrieved:" + st]); continue

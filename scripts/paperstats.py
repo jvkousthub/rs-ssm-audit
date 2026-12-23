@@ -5,10 +5,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D, PAPER = ROOT / "data", ROOT / "paper"
-SCAN_ORDER = ["2D-bi/cross(SS2D)", "1D-spectral", "multi-dir/spiral", "3D-spectral-spatial", "1D-raster/vanilla-SSM", "NR"]
+SCAN_ORDER = ["2D-bi/cross(SS2D)", "1D-spectral", "multi-dir/spiral", "3D-spectral-spatial", "1D-raster/vanilla-SSM", "non-causal", "NR"]
 SCAN_LABEL = {"2D-bi/cross(SS2D)": "2D bi-/cross-scan (SS2D)", "1D-spectral": "1D spectral scan",
               "multi-dir/spiral": "Multi-directional / other", "3D-spectral-spatial": "3D spectral–spatial",
-              "1D-raster/vanilla-SSM": "1D raster / token seq.", "NR": "Not described"}
+              "1D-raster/vanilla-SSM": "1D raster / token seq.", "non-causal": "Non-causal (no order)", "NR": "Not described"}
 
 def rows():
     return list(csv.DictReader(open(D / "audit_table_verified.csv", encoding="utf-8")))

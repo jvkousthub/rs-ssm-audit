@@ -5,7 +5,7 @@ data/spotcheck_extracts.txt
 data/verify_view.txt
 data/spotcheck_sheet.md
 data/*.log
-# Manuscript (under review) and publisher template
+# Manuscript (unpublished) and publisher template
 paper/
 vendor/
 AUDIT_REPORT.md

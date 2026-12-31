@@ -16,7 +16,8 @@ The repository contains the PRISMA-guided harvesting and screening pipeline, the
 | `data/audit_table_verified.csv` | Final audit table (N = 50): one row per paper, ten rubric fields |
 | `data/audit_evidence.json` | Evidence snippet per positive flag, for checking against the PDF |
 | `data/manual_overrides.csv` | Field-level corrections with a reason for each, plus scan and modality labels made with a large language model |
-| `data/spotcheck_result.json` | Result of the stratified 15-paper check, carried out with a large language model |
+| `data/spotcheck_result.json` | Result of the stratified 15-paper check: first pass with a large language model, then all ten fields checked against the PDFs by S. Lingam |
+| `data/label_review.json` | The other 35 papers, whose scan, hybrid, modality, repeated-runs and split labels were proposed by a language model and checked against the PDFs by the authors |
 | `data/prisma_counts.json`, `data/fulltext_log.csv` | PRISMA counts and the per-record full-text log |
 | `data/screened_included.csv`, `data/audit_candidates.csv`, `data/trend.csv` | Screened corpus (metadata only), ranked audit pool, half-yearly trend |
 

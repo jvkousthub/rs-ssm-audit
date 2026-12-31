@@ -68,6 +68,11 @@ def compute():
               "spot-fields": sp["fields_checked"], "spot-agree": sp["agree"],
               "spot-pct": f"{100 * sp['agree'] / sp['fields_checked']:.1f}",
               "spot-disagree": sp["fields_checked"] - sp["agree"], "fields-per-paper": len(METRICS)})
+    ov = [o for o in csv.DictReader(open(D / "manual_overrides.csv", encoding="utf-8-sig")) if o["note"].startswith("Second check")]
+    s.update({f"recheck-{k}": sum(o["field"] == f for o in ov) for k, f in (("seed", "multi_seed"), ("split", "split"), ("lat", "latency"), ("flops", "flops"), ("params", "params"), ("vram", "vram"))})
+    lr = json.loads((D / "label_review.json").read_text(encoding="utf-8"))
+    s.update({"lab-n": lr["papers"]})
+    assert len(lr["checked_by_author"]) == lr["papers"], "paper text says every label was checked by an author"
     for g in ("all", "cls", "seg"):
         r = group(g); n = len(r)
         assert n > 0

@@ -3,7 +3,7 @@
  "papers_cls": 8,
  "papers_seg": 7,
  "fields_checked": 150,
- "agree": 148,
+ "agree": 144,
  "disagreements": [
   {
    "id": "10.3390/rs16244653",
@@ -16,11 +16,35 @@
    "field": "params",
    "rule": "Y",
    "fulltext": "N"
+  },
+  {
+   "id": "10.1109/jstars.2025.3585640",
+   "field": "multi_seed",
+   "rule": "N",
+   "fulltext": "Y"
+  },
+  {
+   "id": "10.1109/jstars.2025.3585640",
+   "field": "latency",
+   "rule": "Y",
+   "fulltext": "N"
+  },
+  {
+   "id": "10.3390/s26020640",
+   "field": "split",
+   "rule": "disjoint/official",
+   "fulltext": "NR"
+  },
+  {
+   "id": "10.3390/rs17152639",
+   "field": "split",
+   "rule": "disjoint/official",
+   "fulltext": "NR"
   }
  ],
  "sample": "random.Random(42); 8 classification + 7 segmentation from audit_table_verified.csv",
- "method": "Each field compared with the PDF text: evidence snippet for positive flags, keyword-window search for negative flags (scripts/verify_view.py). Performed with LLM assistance on the refined rule set; to be confirmed by the authors. Latency = inference/test time only; under that definition the MorpMamba rule value (N) is correct, so it is no longer a disagreement.",
- "status": "pending author confirmation",
+ "method": "First pass with a large language model: evidence snippet for positive flags, keyword-window search for negative flags (scripts/verify_view.py). S. Lingam then checked all ten fields of the 15 papers against the PDFs. Latency = inference/test time only.",
+ "status": "confirmed by S. Lingam, 24 Dec 2026",
  "sample_ids": [
   "10.1109/jstars.2025.3585640",
   "arXiv:2408.14255",

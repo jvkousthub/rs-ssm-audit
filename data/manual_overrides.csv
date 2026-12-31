@@ -6,7 +6,7 @@ arXiv:2509.20918,latency,N,Full-text check: only qualitative mention; no measure
 10.3390/rs17193367,params,N,"Verification sample: parameters mentioned only in prose (LoRA, trainable parameters); no parameter count reported"
 arXiv:2404.08489,scan,1D-spectral+hybrid,LLM-assisted label from the method section (review fix #2)
 arXiv:2404.08489,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2501.04944,scan,1D-spectral+1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2501.04944,scan,1D-spectral+1D-raster/vanilla-SSM,"Author check of the labelling sheet, Dec 2026: only 1x1 embedding and Mamba blocks, not hybrid"
 arXiv:2501.04944,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2404.18213,scan,1D-spectral+2D-bi/cross(SS2D),LLM-assisted label from the method section (review fix #2)
 arXiv:2404.18213,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -14,13 +14,13 @@ arXiv:2408.14255,scan,1D-spectral+2D-bi/cross(SS2D)+hybrid,LLM-assisted label fr
 arXiv:2408.14255,modality,HSI+multisource,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2405.12487,scan,3D-spectral-spatial,LLM-assisted label from the method section (review fix #2)
 arXiv:2405.12487,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2404.18401,scan,1D-spectral+1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2404.18401,scan,1D-spectral+1D-raster/vanilla-SSM,"Author check of the labelling sheet, Dec 2026: MLP token mapping and Mamba blocks, not hybrid"
 arXiv:2404.18401,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2405.12003,scan,multi-dir/spiral,LLM-assisted label from the method section (review fix #2)
 arXiv:2405.12003,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2410.05100,scan,1D-spectral+2D-bi/cross(SS2D),LLM-assisted label from the method section (review fix #2)
 arXiv:2410.05100,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2408.01372,scan,1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2408.01372,scan,NR+hybrid,"S. Lingam check, 24 Dec 2026: token order not described"
 arXiv:2408.01372,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2406.07050,scan,1D-spectral+1D-raster/vanilla-SSM+hybrid,"LLM-assisted label, second pass: spectral bidirectional + spatial unidirectional scan"
 arXiv:2406.07050,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -28,31 +28,31 @@ arXiv:2407.08255,scan,1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the m
 arXiv:2407.08255,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 10.1109/jstars.2025.3539791,scan,1D-spectral+hybrid,LLM-assisted label from the method section (review fix #2)
 10.1109/jstars.2025.3539791,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2408.01231,scan,1D-raster/vanilla-SSM,"LLM-assisted label, second pass: single sequence of wavelet features"
+arXiv:2408.01231,scan,NR,"Author check of the labelling sheet, Dec 2026: token reading order not stated"
 arXiv:2408.01231,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2504.20509,scan,1D-spectral+2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, second pass: four corner-to-corner routes = 2D cross scan; bidirectional spectral"
 arXiv:2504.20509,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2503.06446,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 arXiv:2503.06446,modality,HSI+multisource,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2408.01224,scan,1D-spectral+1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2408.01224,scan,NR+hybrid,"Author check of the labelling sheet, Dec 2026: token reading order not stated; multi-head attention"
 arXiv:2408.01224,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-10.1109/jstars.2025.3598755,scan,1D-spectral+2D-bi/cross(SS2D),LLM-assisted label from the method section (review fix #2)
+10.1109/jstars.2025.3598755,scan,2D-bi/cross(SS2D),"Author check of the labelling sheet, Dec 2026: four-direction scan with skipping; channel branch uses a Fourier transform"
 10.1109/jstars.2025.3598755,modality,HSI+multisource,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs17152577,scan,1D-spectral+hybrid,LLM-assisted label from the method section (review fix #2)
 10.3390/rs17152577,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-10.1109/tetc.2025.3626943,scan,1D-raster/vanilla-SSM+hybrid,LLM-assisted label from the method section (review fix #2)
+10.1109/tetc.2025.3626943,scan,multi-dir/spiral+hybrid,"Author check of the labelling sheet, Dec 2026: tokens reordered by a learned priority score (Fig. 2)"
 10.1109/tetc.2025.3626943,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs16214050,scan,2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, third pass: abstract states a 2D selective scanning mechanism; 3D-/2D-CNN front end"
 10.3390/rs16214050,modality,HSI+multisource,LLM-assisted label from the method and dataset sections (review fix #3)
 10.1109/jstars.2025.3585640,scan,1D-spectral+2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 10.1109/jstars.2025.3585640,modality,HSI+multisource,LLM-assisted label from the method and dataset sections (review fix #3)
-10.3390/rs17132208,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
+10.3390/rs17132208,scan,1D-raster/vanilla-SSM+hybrid,"Author check of the labelling sheet, Dec 2026: bidirectional Vision Mamba on convolution features"
 10.3390/rs17132208,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs17142489,scan,1D-spectral+1D-raster/vanilla-SSM,LLM-assisted label from the method section (review fix #2)
 10.3390/rs17142489,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs16244653,scan,1D-spectral+2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, second pass: sub-spectrum scan + SS2D; spatial attention and convolution"
 10.3390/rs16244653,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2504.09446,scan,1D-spectral+multi-dir/spiral,"LLM-assisted label, second pass: learned sparse spatial and spectral token orders"
+arXiv:2504.09446,scan,1D-spectral+multi-dir/spiral+hybrid,"S. Lingam check, 24 Dec 2026: separate attention fusion module"
 arXiv:2504.09446,modality,HSI,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2404.02457,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 arXiv:2404.02457,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -62,9 +62,9 @@ arXiv:2404.01705,scan,1D-raster/vanilla-SSM,LLM-assisted label from the method s
 arXiv:2404.01705,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2408.11545,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 arXiv:2408.11545,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2405.08493,scan,2D-bi/cross(SS2D)+multi-dir/spiral,LLM-assisted label from the method section (review fix #2)
+arXiv:2405.08493,scan,1D-raster/vanilla-SSM+2D-bi/cross(SS2D)+multi-dir/spiral,Second check of the other 35 papers (LLM-assisted): 22 strategies including single-direction row scans; confirmed by author check
 arXiv:2405.08493,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2410.05624,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2410.05624,scan,multi-dir/spiral+hybrid,"Author check of the labelling sheet, Dec 2026: CS2D adds diagonal and anti-diagonal paths"
 arXiv:2410.05624,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs16142620,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 10.3390/rs16142620,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -72,11 +72,11 @@ arXiv:2409.06309,scan,multi-dir/spiral+hybrid,LLM-assisted label from the method
 arXiv:2409.06309,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/s24227266,scan,2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, second pass: SS2D; ResNet-18 main encoder"
 10.3390/s24227266,modality,multimodal-DSM,LLM-assisted label from the method and dataset sections (review fix #3)
-arXiv:2509.20918,scan,2D-bi/cross(SS2D)+multi-dir/spiral+hybrid,LLM-assisted label from the method section (review fix #2)
+arXiv:2509.20918,scan,2D-bi/cross(SS2D)+multi-dir/spiral,"Author check of the labelling sheet, Dec 2026: no CNN or Transformer stage; UperNet decoder"
 arXiv:2509.20918,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 arXiv:2506.18006,scan,2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, second pass: SS2D; ConvSSM decoder"
 arXiv:2506.18006,modality,SAR+MSI,"LLM-assisted label, second pass: M4D (SAR) and MADOS (Sentinel-2)"
-10.1109/jstars.2025.3650425,scan,non-causal,"LLM-assisted label, second pass: NC-SSD, used instead of multidirectional scanning"
+10.1109/jstars.2025.3650425,scan,non-causal+hybrid,Second check of the other 35 papers (LLM-assisted): EfficientNet-B3 backbone; confirmed by author check
 10.1109/jstars.2025.3650425,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/s25196225,scan,2D-bi/cross(SS2D)+hybrid,"LLM-assisted label, second pass: SS2D; ResNet-18 primary encoder"
 10.3390/s25196225,modality,multimodal-DSM,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -98,7 +98,7 @@ arXiv:2604.06844,modality,MSI,LLM-assisted label from the method and dataset sec
 10.1109/jstars.2025.3624209,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
 10.1109/jstars.2026.3688472,scan,1D-raster/vanilla-SSM+hybrid,"LLM-assisted label, second pass: flattened 1-D causal scan; SS2D is only cited as prior work"
 10.1109/jstars.2026.3688472,modality,VHR-optical,LLM-assisted label from the method and dataset sections (review fix #3)
-10.3390/rs18142293,scan,2D-bi/cross(SS2D)+multi-dir/spiral+hybrid,"LLM-assisted label, second pass: horizontal, vertical, S-shaped and diagonal routes; large-kernel convolution path"
+10.3390/rs18142293,scan,multi-dir/spiral+hybrid,"Author check of the labelling sheet, Dec 2026: horizontal, vertical, S-shaped and diagonal routes"
 10.3390/rs18142293,modality,MSI,LLM-assisted label from the method and dataset sections (review fix #3)
 10.3390/rs17152639,scan,2D-bi/cross(SS2D)+hybrid,LLM-assisted label from the method section (review fix #2)
 10.3390/rs17152639,modality,MSI,LLM-assisted label from the method and dataset sections (review fix #3)
@@ -108,7 +108,36 @@ arXiv:2604.06844,modality,MSI,LLM-assisted label from the method and dataset sec
 10.3390/rs17152577,mean_std,N,Review fix #7
 arXiv:2408.01372,latency,N,Review fix #9: reports training time only (Fig. 5); no inference or test time
 arXiv:2404.18401,code,N,"Review fix #4: published version (Remote Sens. 16, 2449) has no repository link"
-arXiv:2410.05624,split,random,"Review fix #4: published version (Remote Sens. 17, 1390) adds GID-15 with a random 60/40 patch split"
 arXiv:2410.05624,datasets,Potsdam;Vaihingen;GID,Review fix #4: published version
 arXiv:2405.08493,params,N,Review fix #4: published version (IEEE JSTARS) gives no parameter count
 arXiv:2405.08493,datasets,Potsdam;Vaihingen;LoveDA;UAVid,Review fix #4: published version evaluates on UAVid
+10.1109/jstars.2025.3585640,multi_seed,Y,"S. Lingam check, 24 Dec 2026: mean±std in Tables II-IV (tables are images)"
+10.1109/jstars.2025.3585640,mean_std,Y,"S. Lingam check, 24 Dec 2026: mean±std in Tables II-IV (tables are images)"
+10.1109/jstars.2025.3585640,latency,N,"S. Lingam check, 24 Dec 2026: Table VI time is called training time, then inference time"
+10.3390/s26020640,split,NR,"S. Lingam check, 24 Dec 2026: only a 7:2:1 ratio and image counts"
+10.3390/rs17152639,split,NR,"S. Lingam check, 24 Dec 2026: only image counts"
+arXiv:2406.07050,multi_seed,Y,Second check of the other 35 papers (LLM-assisted): averages ten repeated experiments with different training samples
+arXiv:2406.07050,runs,10,Second check of the other 35 papers (LLM-assisted): averages ten repeated experiments
+arXiv:2405.12003,multi_seed,Y,Second check of the other 35 papers (LLM-assisted): Tables 3-6 give averages under 5 runs
+arXiv:2405.12003,runs,5,Second check of the other 35 papers (LLM-assisted): averages under 5 runs
+arXiv:2408.11545,multi_seed,Y,Second check of the other 35 papers (LLM-assisted): random image selection on Vaihingen repeated 5 times; no std given
+arXiv:2408.11545,runs,5,Second check of the other 35 papers (LLM-assisted): repeated 5 times on Vaihingen
+arXiv:2408.11545,split,mixed,Second check of the other 35 papers (LLM-assisted): official LoveDA split; random selection of whole images on Vaihingen
+arXiv:2410.05624,split,mixed,Second check of the other 35 papers (LLM-assisted): image IDs listed for Vaihingen and Potsdam; random 60/40 patch split on GID-15
+arXiv:2405.08493,split,disjoint/official,Second check of the other 35 papers (LLM-assisted): image IDs listed for Vaihingen and Potsdam
+10.3390/s24227266,split,disjoint/official,Second check of the other 35 papers (LLM-assisted): image IDs listed for Vaihingen and Potsdam
+10.1109/jstars.2025.3624209,split,disjoint/official,Second check of the other 35 papers (LLM-assisted): image IDs listed for Vaihingen and Potsdam
+10.3390/rs18142293,split,mixed,Second check of the other 35 papers (LLM-assisted): 7:3 split with random seeds on Landslide4Sense; original GVLM split
+arXiv:2404.18213,split,disjoint/official,Second check of the other 35 papers (LLM-assisted): states a disjoint sampling strategy
+10.1109/jstars.2025.3539791,split,disjoint/official,Second check of the other 35 papers (LLM-assisted): predefined training and test splits from the dataset references
+arXiv:2404.18213,latency,N,Second check of the other 35 papers (LLM-assisted): Fig. 4 labels the times as training speed
+arXiv:2501.04944,runs,10,"Author check of the labelling sheet, Dec 2026: main comparisons and ablations run ten times; other analyses five"
+10.3390/rs17132208,split,NR,"Author check of the labelling sheet, Dec 2026: percentages only; does not say how the split was made"
+10.3390/rs16214050,runs,10,Second check of the other 35 papers (LLM-assisted): experiment repeated ten times; confirmed by author check
+arXiv:2501.04944,latency,Y,Second check of the other 35 papers (LLM-assisted): Table VII gives time to test a whole image
+arXiv:2405.12003,latency,Y,Second check of the other 35 papers (LLM-assisted): Table 7 gives test time in seconds
+10.1109/jstars.2025.3539791,latency,Y,Second check of the other 35 papers (LLM-assisted): Table VIII (image) gives testing time
+10.1109/jstars.2025.3539791,flops,Y,Second check of the other 35 papers (LLM-assisted): Table VIII (image) gives FLOPs
+10.1109/tetc.2025.3626943,vram,N,"Second check of the other 35 papers (LLM-assisted): memory is calculated from tensor sizes, not measured"
+arXiv:2503.06446,params,N,"Second check of the other 35 papers (LLM-assisted): says only ""a very small number of parameters""; no count"
+10.3390/rs17173120,flops,Y,Second check of the other 35 papers (LLM-assisted): Fig. 9 plots FLOPs for each model
